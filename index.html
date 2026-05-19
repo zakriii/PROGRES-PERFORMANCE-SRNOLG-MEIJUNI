@@ -1,0 +1,1894 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Overview Progres Performance — Sarana Olahraga | PT MEGA PERKASA JAYA</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════
+   GLOBAL
+═══════════════════════════════════════════════════ */
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --navy:#0d2244;--navy-m:#163460;--navy-l:#1e4080;
+  --orange:#f47920;--orange-d:#c8590a;
+  --white:#fff;--gray-l:#f0f4f8;--gray:#c8d2df;
+  --green:#27ae60;--green-d:#1e8449;
+  --blue:#2980b9;--blue-d:#1f5f8b;
+  --red:#c0392b;--red-d:#922b21;
+  --purple:#6c3483;--gold:#f5a623;--yellow:#f1c40f;--teal:#16a085;
+}
+html,body{height:100%;}
+body{font-family:'Barlow',sans-serif;background:#1a232f;color:#111;min-height:100vh;}
+
+/* ═══════════════════════════════════════════════════
+   HEADER (brand)
+═══════════════════════════════════════════════════ */
+.ph{background:var(--navy);display:flex;align-items:stretch;height:56px;border-bottom:3px solid var(--orange);}
+.ph-l{padding:0 14px;flex:1;display:flex;align-items:center;gap:12px;overflow:hidden;}
+.ph-logos{display:flex;gap:8px;align-items:center;flex-shrink:0;}
+.ph-logo-box{background:#fff;border-radius:5px;padding:3px 7px;width:78px;height:42px;
+  display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px solid transparent;transition:border-color .15s;cursor:pointer;}
+.ph-logo-box:hover{border-color:var(--orange);}
+.ph-logo-box img{max-width:100%;max-height:100%;object-fit:contain;display:block;}
+.ph-logo-ph{font-size:7.5px;color:#7a8b9c;text-align:center;line-height:1.3;font-weight:700;}
+.ph-info{color:rgba(255,255,255,.65);font-size:9.5px;line-height:1.65;flex:1;min-width:0;overflow:hidden;}
+.ph-info strong{color:#fff;font-size:11px;font-weight:800;letter-spacing:.4px;display:block;}
+.ph-r{background:linear-gradient(135deg,var(--orange-d),var(--orange));
+  display:flex;flex-direction:column;justify-content:center;align-items:flex-end;padding:0 18px;flex:0 0 170px;}
+.ph-brand{font-family:'Bebas Neue',sans-serif;font-size:17px;color:#fff;letter-spacing:.06em;line-height:1.15;}
+.ph-sub{font-size:8px;color:rgba(255,255,255,.9);letter-spacing:.2em;text-transform:uppercase;font-weight:700;}
+
+/* ═══════════════════════════════════════════════════
+   TITLE BAND
+═══════════════════════════════════════════════════ */
+.tb{background:linear-gradient(90deg,var(--navy-m),var(--navy));display:flex;align-items:center;
+  justify-content:space-between;padding:0 20px;height:58px;}
+.tb-left{flex:1;min-width:0;}
+.tb-t{font-family:'Bebas Neue',sans-serif;font-size:26px;color:#fff;letter-spacing:.16em;line-height:1.05;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.tb-t span{color:var(--orange);}
+.tb-s{font-family:'Barlow Condensed',sans-serif;font-size:10.5px;color:var(--gray);letter-spacing:.16em;
+  text-transform:uppercase;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.tb-badges{display:flex;gap:7px;align-items:center;flex-shrink:0;margin-left:14px;}
+.tbb{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;
+  padding:6px 13px;text-align:center;min-width:82px;}
+.tbb.hl{background:var(--orange);border-color:var(--orange-d);}
+.tbb .bl{font-size:8px;color:rgba(255,255,255,.78);font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.25;}
+.tbb .bv{font-family:'Bebas Neue',sans-serif;font-size:21px;color:#fff;line-height:1.1;}
+.tbb .bv em{font-style:normal;font-size:12px;opacity:.85;}
+.tbb .bu{font-size:7.5px;color:rgba(255,255,255,.6);letter-spacing:.09em;text-transform:uppercase;}
+
+/* ═══════════════════════════════════════════════════
+   TABS
+═══════════════════════════════════════════════════ */
+#tabs{background:#0d1520;display:flex;padding:0 12px;gap:2px;border-bottom:2px solid var(--orange);position:sticky;top:0;z-index:80;}
+.tab{padding:12px 24px;font-family:'Barlow Condensed',sans-serif;font-size:13.5px;font-weight:800;
+  color:#7c8c9e;letter-spacing:.13em;text-transform:uppercase;cursor:pointer;transition:.15s;
+  border-bottom:3px solid transparent;background:transparent;border-top:none;border-left:none;border-right:none;}
+.tab:hover{color:#c8d2df;}
+.tab.act{color:#fff;border-bottom-color:var(--orange);background:rgba(244,121,32,.07);}
+.tab-spacer{flex:1;}
+.tab-tools{display:flex;align-items:center;gap:7px;padding:7px 0;}
+.cb{padding:6px 12px;border:none;border-radius:4px;font-family:'Barlow',sans-serif;font-size:11px;font-weight:700;cursor:pointer;transition:.15s;white-space:nowrap;}
+.cb:hover{filter:brightness(1.15);}
+.cb-o{background:var(--orange);color:#fff;}
+.cb-g{background:var(--green);color:#fff;}
+.cb-b{background:#131f2e;color:#aaa;border:1px solid #1e2d40;}
+.cb-r{background:var(--red);color:#fff;}
+.cb-p{background:var(--purple);color:#fff;}
+.cb-bl{background:var(--blue);color:#fff;}
+
+/* ═══════════════════════════════════════════════════
+   MAIN
+═══════════════════════════════════════════════════ */
+#main{padding:14px 16px 70px 16px;}
+.sect{display:none;}
+.sect.act{display:block;}
+
+/* ═══════════════════════════════════════════════════
+   SUMMARY CARDS
+═══════════════════════════════════════════════════ */
+.sum-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-bottom:14px;}
+.sc{background:linear-gradient(135deg,#fff,#f6f9fd);border-radius:8px;padding:13px 16px;
+  border:1px solid #d5deea;position:relative;overflow:hidden;}
+.sc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--navy);}
+.sc.tns::before{background:var(--green);}
+.sc.bsk::before{background:var(--blue);}
+.sc.vol::before{background:var(--orange);}
+.sc-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;}
+.sc-area{font-family:'Barlow Condensed',sans-serif;font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#5a7080;}
+.sc-tag{font-size:9px;font-weight:800;padding:2px 8px;border-radius:3px;color:#fff;letter-spacing:.06em;text-transform:uppercase;}
+.sc-tag.tns{background:var(--green);}
+.sc-tag.bsk{background:var(--blue);}
+.sc-tag.vol{background:var(--orange);}
+.sc-tag.tot{background:var(--navy);}
+.sc-tit{font-family:'Bebas Neue',sans-serif;font-size:18px;color:var(--navy);letter-spacing:.05em;line-height:1.1;margin-bottom:8px;}
+.sc-vals{display:flex;gap:10px;align-items:flex-end;}
+.sc-vi{flex:1;}
+.sc-vl{font-size:8.5px;font-weight:800;color:#7d8c9c;letter-spacing:.08em;text-transform:uppercase;margin-bottom:1px;}
+.sc-vv{font-family:'Bebas Neue',sans-serif;font-size:22px;color:var(--navy);line-height:1;}
+.sc-vv.red{color:var(--red);}
+.sc-vv.grn{color:var(--green-d);}
+.sc-vv.blu{color:var(--blue-d);}
+.sc-bar{margin-top:9px;height:10px;background:#e0e7f0;border-radius:5px;overflow:hidden;position:relative;}
+.sc-bar-fill{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--blue-d),var(--blue));transition:width .4s;}
+.sc-bar-plan{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--red);}
+
+/* ═══════════════════════════════════════════════════
+   TOOLBAR
+═══════════════════════════════════════════════════ */
+.tools{background:#fff;border-radius:8px;padding:11px 14px;border:1px solid #d5deea;
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px;}
+.tool-grp{display:flex;align-items:center;gap:6px;}
+.tool-grp label{font-size:9.5px;font-weight:800;color:#5a7080;letter-spacing:.1em;text-transform:uppercase;}
+.tool-grp select,.tool-grp input{padding:6px 10px;border:1px solid #d5deea;border-radius:4px;font-size:12px;
+  background:#fff;outline:none;font-family:'Barlow',sans-serif;color:#222;}
+.tool-grp select:focus,.tool-grp input:focus{border-color:var(--orange);}
+.tool-grp input[type=text]{min-width:220px;}
+.tool-spc{flex:1;}
+.btn{padding:7px 13px;border:none;border-radius:4px;font-family:'Barlow',sans-serif;font-size:11px;font-weight:700;cursor:pointer;transition:.15s;}
+.btn:hover{filter:brightness(1.1);}
+.btn-o{background:var(--orange);color:#fff;}
+.btn-g{background:var(--green);color:#fff;}
+.btn-b{background:#e8eef5;color:#445566;border:1px solid #d5deea;}
+.btn-r{background:var(--red);color:#fff;}
+.btn-p{background:var(--purple);color:#fff;}
+.btn-bl{background:var(--blue);color:#fff;}
+
+/* ═══════════════════════════════════════════════════
+   TABLE
+═══════════════════════════════════════════════════ */
+.tw{background:#fff;border-radius:8px;border:1px solid #d5deea;overflow:hidden;}
+.tw-hdr{background:linear-gradient(90deg,var(--navy),var(--navy-m));padding:11px 16px;
+  display:flex;align-items:center;justify-content:space-between;}
+.tw-hdr-t{font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:800;color:#fff;letter-spacing:.14em;text-transform:uppercase;}
+.tw-hdr-c{font-size:11.5px;color:rgba(255,255,255,.7);font-weight:600;}
+.tw-hdr-c strong{color:var(--orange);font-weight:800;}
+
+.tbl-scroll{overflow-x:auto;}
+table.ptbl{width:100%;border-collapse:collapse;font-size:11.5px;table-layout:fixed;}
+table.ptbl thead th{background:#e8eef5;color:var(--navy);font-weight:800;text-align:left;
+  padding:9px 9px;font-size:10px;letter-spacing:.07em;text-transform:uppercase;
+  border-bottom:2px solid #c8d2df;white-space:nowrap;}
+table.ptbl tbody td{padding:7px 9px;border-bottom:1px solid #eef1f5;vertical-align:middle;word-wrap:break-word;}
+table.ptbl tbody tr:hover{background:#f7faff;}
+table.ptbl tbody tr.lvl-parent{background:#f0f4f8;}
+table.ptbl tbody tr.lvl-parent:hover{background:#e8eef5;}
+table.ptbl tbody tr.lvl-parent td{font-weight:800;color:var(--navy);}
+table.ptbl tbody tr.lvl-top{background:#dde6f0;}
+table.ptbl tbody tr.lvl-top td{font-weight:800;color:var(--navy);font-size:12px;letter-spacing:.04em;text-transform:uppercase;}
+table.ptbl tbody tr.lvl-top:hover{background:#d5deea;}
+table.ptbl tbody tr.lvl-area{background:linear-gradient(90deg,var(--navy),var(--navy-m));}
+table.ptbl tbody tr.lvl-area td{color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:.1em;text-transform:uppercase;padding:9px 9px;}
+table.ptbl tbody tr.lvl-area:hover{background:linear-gradient(90deg,var(--navy-m),var(--navy));}
+
+/* Column widths */
+table.ptbl th.c-no,table.ptbl td.c-no{width:38px;text-align:center;color:#7d8c9c;font-weight:600;}
+table.ptbl th.c-code,table.ptbl td.c-code{width:82px;font-family:'Barlow Condensed',sans-serif;font-weight:800;color:var(--navy);letter-spacing:.04em;font-size:11px;}
+table.ptbl th.c-area,table.ptbl td.c-area{width:66px;text-align:center;}
+table.ptbl th.c-epc,table.ptbl td.c-epc{width:104px;}
+table.ptbl th.c-name,table.ptbl td.c-name{width:auto;color:#1a2638;line-height:1.35;}
+table.ptbl th.c-vol,table.ptbl td.c-vol{width:74px;text-align:right;font-family:'Barlow Condensed',sans-serif;color:#5a7080;font-size:11px;}
+table.ptbl th.c-unit,table.ptbl td.c-unit{width:46px;text-align:center;color:#7d8c9c;font-size:10.5px;}
+table.ptbl th.c-bobot,table.ptbl td.c-bobot{width:64px;text-align:right;font-family:'Barlow Condensed',sans-serif;font-weight:700;color:var(--navy);}
+table.ptbl th.c-plan,table.ptbl td.c-plan{width:64px;text-align:right;font-family:'Barlow Condensed',sans-serif;font-weight:700;color:var(--blue-d);}
+table.ptbl th.c-real,table.ptbl td.c-real{width:64px;text-align:right;font-family:'Barlow Condensed',sans-serif;font-weight:800;}
+table.ptbl td.c-real.pos{color:var(--green-d);}
+table.ptbl td.c-real.part{color:#a85b0e;}
+table.ptbl td.c-real.zero{color:#7d8c9c;}
+table.ptbl th.c-dev,table.ptbl td.c-dev{width:70px;text-align:right;font-family:'Barlow Condensed',sans-serif;font-weight:800;}
+table.ptbl td.c-dev.pos{color:var(--green-d);}
+table.ptbl td.c-dev.neg{color:var(--red-d);}
+table.ptbl td.c-dev.zero{color:#7d8c9c;}
+table.ptbl th.c-pbar,table.ptbl td.c-pbar{width:148px;}
+table.ptbl th.c-status,table.ptbl td.c-status{width:136px;}
+table.ptbl th.c-act,table.ptbl td.c-act{width:80px;text-align:center;}
+
+/* chips & tags */
+.chip{display:inline-block;padding:2px 8px;border-radius:3px;font-size:9px;font-weight:800;color:#fff;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;}
+.ch-tns{background:var(--green);}
+.ch-bsk{background:var(--blue);}
+.ch-vol{background:var(--orange);}
+
+.epcg{display:inline-block;padding:2px 7px;border-radius:3px;font-size:9px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;}
+.epcg-prs{background:#fff3cd;color:#856404;border:1px solid #f1c40f;}
+.epcg-eng{background:#d1ecf1;color:#0c5460;border:1px solid #5bc0de;}
+.epcg-prc{background:#e2d5f0;color:#5d3c8a;border:1px solid #8e6cb6;}
+.epcg-con{background:#d4edda;color:#155724;border:1px solid #28a745;}
+
+/* mini progress bar */
+.mpb{height:9px;background:#e0e7f0;border-radius:4px;overflow:hidden;position:relative;}
+.mpb-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--blue-d),var(--blue));}
+.mpb-fill.full{background:linear-gradient(90deg,var(--green-d),var(--green));}
+.mpb-fill.partial{background:linear-gradient(90deg,#d68910,#f39c12);}
+.mpb-fill.zero{background:#bbb;}
+.mpb-plan{position:absolute;top:-1px;bottom:-1px;width:2px;background:var(--red);}
+.mpb-lbl{display:flex;justify-content:space-between;font-size:8.5px;font-family:'Barlow Condensed',sans-serif;font-weight:700;color:#5a7080;margin-top:2px;}
+
+/* status dropdown */
+.stsel{width:100%;padding:4px 6px;border:1px solid #d5deea;border-radius:3px;font-size:10.5px;
+  background:#fff;outline:none;font-family:'Barlow',sans-serif;cursor:pointer;font-weight:700;}
+.stsel.s-na{color:#7d8c9c;background:#f7f9fc;}
+.stsel.s-pl{color:#0c5460;background:#d1ecf1;border-color:#5bc0de;}
+.stsel.s-pr{color:#856404;background:#fff3cd;border-color:#f1c40f;}
+.stsel.s-dn{color:#155724;background:#d4edda;border-color:#28a745;}
+.stsel.s-hd{color:#721c24;background:#f8d7da;border-color:#dc3545;}
+.stsel.s-cr{color:#fff;background:var(--red);border-color:var(--red-d);}
+
+/* row actions */
+.row-act{display:flex;gap:4px;justify-content:center;}
+.iab{background:#e8eef5;border:1px solid #d5deea;border-radius:3px;padding:3px 7px;cursor:pointer;font-size:11px;line-height:1;transition:.15s;}
+.iab:hover{background:#d5deea;}
+.iab.ed{background:#fff3e0;border-color:#ffcc80;}
+.iab.ed:hover{background:#ffe0b2;}
+.iab.dl{background:#fde8e8;border-color:#f5b5b5;}
+.iab.dl:hover{background:#fcc;}
+
+/* ═══════════════════════════════════════════════════
+   GANTT CHART
+═══════════════════════════════════════════════════ */
+.gantt-wrap{background:#fff;border-radius:8px;border:1px solid #d5deea;overflow:hidden;}
+.gantt-info{display:flex;gap:14px;padding:10px 14px;background:#f0f4f8;border-bottom:1px solid #d5deea;font-size:11px;color:#5a7080;flex-wrap:wrap;}
+.gantt-info span{display:flex;align-items:center;gap:5px;}
+.gantt-info i{display:inline-block;width:16px;height:9px;border-radius:2px;}
+.gi-plan{background:linear-gradient(90deg,#5499c7,#2980b9);}
+.gi-act-on{background:linear-gradient(90deg,var(--green-d),var(--green));}
+.gi-act-late{background:linear-gradient(90deg,#d68910,#f39c12);}
+.gi-act-crit{background:linear-gradient(90deg,var(--red-d),var(--red));}
+.gi-today{width:2px;background:var(--red);height:14px;}
+
+.gantt-scroll{overflow:auto;max-height:75vh;position:relative;}
+.gantt-grid{display:grid;min-width:1450px;}
+.gantt-head{display:contents;}
+.gantt-head > div{background:#e8eef5;color:var(--navy);font-weight:800;font-size:10px;letter-spacing:.05em;
+  text-transform:uppercase;padding:9px 8px;border-bottom:2px solid #c8d2df;border-right:1px solid #d5deea;
+  position:sticky;top:0;z-index:6;}
+
+/* Left frozen columns */
+.gh-no,.gc-no{width:36px;text-align:center;}
+.gh-code,.gc-code{width:78px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:10.5px;color:var(--navy);letter-spacing:.04em;}
+.gh-name,.gc-name{min-width:230px;}
+.gh-area,.gc-area{width:62px;text-align:center;}
+.gh-pst,.gh-pft,.gh-ast,.gh-aft{width:96px;}
+.gh-status,.gc-status{width:118px;}
+.gh-prog,.gc-prog{width:64px;text-align:right;}
+
+.gantt-row{display:contents;}
+.gantt-row > div{padding:7px 8px;border-bottom:1px solid #eef1f5;border-right:1px solid #f0f4f8;font-size:11px;background:#fff;}
+.gantt-row:hover > div{background:#f7faff;}
+.gantt-row.task-area > div{background:linear-gradient(90deg,var(--navy),var(--navy-m));color:#fff;font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:8px 9px;}
+.gantt-row.task-area:hover > div{background:linear-gradient(90deg,var(--navy-m),var(--navy));}
+
+.gc-name{color:#1a2638;line-height:1.35;font-size:11px;font-weight:600;word-wrap:break-word;}
+.gc-date{display:flex;gap:2px;align-items:center;}
+.gc-date input{width:100%;padding:3px 5px;border:1px solid #d5deea;border-radius:3px;font-size:10.5px;outline:none;font-family:'Barlow',sans-serif;}
+.gc-date input:focus{border-color:var(--orange);}
+.gc-date input.act-in{background:#fffbe6;}
+.gc-prog input{width:100%;padding:3px 5px;border:1px solid #d5deea;border-radius:3px;font-size:10.5px;outline:none;text-align:right;font-family:'Barlow Condensed',sans-serif;font-weight:700;}
+.gc-prog input:focus{border-color:var(--orange);}
+
+/* timeline column */
+.gh-tl,.gc-tl{flex:1;min-width:560px;padding:0!important;position:relative;background:#fafcff;border-right:none!important;}
+.gh-tl{overflow:hidden;}
+.tl-months{display:flex;border-bottom:1px solid #d5deea;}
+.tl-month{flex:1;padding:6px 0;text-align:center;font-weight:800;font-size:10.5px;color:var(--navy);letter-spacing:.1em;text-transform:uppercase;border-right:1px solid #d5deea;background:#e8eef5;}
+.tl-month:last-child{border-right:none;}
+.tl-days{display:flex;font-size:8.5px;font-family:'Barlow Condensed',sans-serif;font-weight:700;color:#7d8c9c;}
+.tl-day{flex:1;text-align:center;padding:3px 0;border-right:1px solid #eef1f5;line-height:1;}
+.tl-day.wkn{background:#fef5ec;color:#a85b0e;}
+.tl-day.today{background:var(--orange);color:#fff;font-weight:800;}
+
+.gc-tl{position:relative;height:auto;min-height:38px;}
+.gc-tl-grid{position:absolute;inset:0;display:flex;pointer-events:none;}
+.gc-tl-grid > i{flex:1;border-right:1px solid #f0f4f8;}
+.gc-tl-grid > i.wkn{background:rgba(244,121,32,.04);}
+.gc-tl-today{position:absolute;top:0;bottom:0;width:2px;background:var(--red);z-index:2;pointer-events:none;}
+
+.gbar{position:absolute;height:9px;border-radius:3px;display:flex;align-items:center;padding:0 5px;
+  font-size:9px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden;letter-spacing:.04em;font-family:'Barlow Condensed',sans-serif;}
+.gbar-plan{background:linear-gradient(90deg,#5499c7,#2980b9);top:7px;box-shadow:0 1px 2px rgba(41,128,185,.3);}
+.gbar-act{top:21px;}
+.gbar-act.on{background:linear-gradient(90deg,var(--green-d),var(--green));box-shadow:0 1px 2px rgba(39,174,96,.3);}
+.gbar-act.late{background:linear-gradient(90deg,#d68910,#f39c12);box-shadow:0 1px 2px rgba(243,156,18,.3);}
+.gbar-act.crit{background:linear-gradient(90deg,var(--red-d),var(--red));box-shadow:0 1px 2px rgba(192,57,43,.3);}
+.gbar-act.done{background:linear-gradient(90deg,#27ae60,#16a085);box-shadow:0 1px 2px rgba(22,160,133,.3);}
+.gbar:hover{filter:brightness(1.1);}
+
+/* ═══════════════════════════════════════════════════
+   MODALS
+═══════════════════════════════════════════════════ */
+.mbg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:5000;align-items:center;justify-content:center;}
+.mbg.on{display:flex;}
+.md{background:#0d1520;border-radius:9px;padding:22px;width:540px;max-width:94vw;
+  border:1px solid #1e2d40;box-shadow:0 20px 60px rgba(0,0,0,.6);max-height:92vh;overflow-y:auto;}
+.md-t{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:800;
+  color:var(--orange);letter-spacing:1.5px;text-transform:uppercase;
+  margin-bottom:15px;padding-bottom:10px;border-bottom:1px solid #1e2d40;}
+.fg{margin-bottom:11px;}
+.fg label{display:block;font-size:9.5px;font-weight:800;color:#5a7080;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px;}
+.fg input,.fg select,.fg textarea{width:100%;padding:8px 10px;background:#131f2e;
+  border:1px solid #1e2d40;border-radius:4px;color:#ddd;font-family:'Barlow',sans-serif;font-size:13px;outline:none;}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--orange);}
+.fg textarea{resize:vertical;min-height:60px;}
+.fgr{display:flex;gap:10px;}.fgr .fg{flex:1;}
+.ma{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap;}
+.mb{padding:8px 16px;border:none;border-radius:4px;font-family:'Barlow',sans-serif;font-size:11.5px;font-weight:700;cursor:pointer;transition:.15s;}
+.mb:hover{filter:brightness(1.1);}
+.mb-o{background:var(--orange);color:#fff;}
+.mb-g{background:var(--green);color:#fff;}
+.mb-r{background:var(--red);color:#fff;}
+.mb-d{background:#131f2e;color:#aaa;border:1px solid #1e2d40;}
+
+/* toast */
+#toast{position:fixed;bottom:22px;right:22px;background:#0d1520;
+  border:1px solid var(--orange);border-radius:7px;padding:10px 18px;
+  color:#ddd;font-size:12px;font-weight:600;z-index:6000;
+  opacity:0;transform:translateY(8px);transition:.25s;pointer-events:none;}
+#toast.on{opacity:1;transform:translateY(0);}
+
+/* ═══════════════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════════════ */
+#pf{background:var(--navy);padding:0 18px;display:flex;justify-content:space-between;
+  align-items:center;border-top:3px solid var(--orange);height:42px;position:fixed;bottom:0;left:0;right:0;z-index:50;}
+.pf-l{font-size:9px;color:rgba(255,255,255,.55);letter-spacing:.06em;text-transform:uppercase;font-weight:700;}
+.pf-l strong{color:#fff;font-size:10px;}
+.pf-c{display:flex;gap:14px;}
+.pf-fb{display:flex;align-items:center;gap:6px;}
+.pf-fb-ic{width:20px;height:20px;border:1px solid rgba(255,255,255,.25);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--orange);font-weight:800;}
+.pf-fb-tx{font-family:'Barlow Condensed',sans-serif;font-size:8px;font-weight:800;color:rgba(255,255,255,.78);text-transform:uppercase;letter-spacing:.06em;line-height:1.3;}
+.pf-r{font-family:'Barlow Condensed',sans-serif;font-size:10.5px;font-weight:800;color:#fff;letter-spacing:.06em;}
+
+/* signatures inside print */
+.sign-block{margin-top:30px;background:#fff;border-radius:8px;border:1px solid #d5deea;padding:20px;}
+.sign-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+.sign-col{text-align:center;}
+.sign-col-t{font-family:'Barlow Condensed',sans-serif;font-size:11.5px;font-weight:800;color:var(--navy);letter-spacing:.12em;text-transform:uppercase;margin-bottom:60px;}
+.sign-col-n{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:800;color:var(--navy);letter-spacing:.05em;border-top:2px solid var(--navy);padding-top:6px;}
+.sign-col-r{font-size:10px;color:#5a7080;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;}
+
+/* ═══════════════════════════════════════════════════
+   PRINT
+═══════════════════════════════════════════════════ */
+@media print{
+  #tabs,.tools,.row-act,.iab,.tab-tools,#pf,.gh-act,.gc-act{display:none!important;}
+  body{background:#fff!important;}
+  #main{padding:0!important;padding-bottom:0!important;}
+  .gantt-scroll{max-height:none;overflow:visible;}
+  @page{size:A3 landscape;margin:8mm;}
+}
+</style>
+</head>
+<body>
+
+<!-- ════════ HEADER ════════ -->
+<div class="ph">
+  <div class="ph-l">
+    <div class="ph-logos">
+      <div class="ph-logo-box" onclick="trigLogo('pkt')" title="Klik untuk upload logo Pupuk Kaltim">
+        <div class="ph-logo-ph" id="logo-pkt-ph">PUPUK<br>KALTIM</div>
+        <img id="logo-pkt-img" style="display:none">
+      </div>
+      <div class="ph-logo-box" onclick="trigLogo('mpj')" title="Klik untuk upload logo Mega Perkasa Jaya">
+        <div class="ph-logo-ph" id="logo-mpj-ph">MEGA<br>PERKASA<br>JAYA</div>
+        <img id="logo-mpj-img" style="display:none">
+      </div>
+    </div>
+    <div class="ph-info">
+      <strong>PT MEGA PERKASA JAYA</strong>
+      Jl. Belibis No 6, Bontang, Kalimantan Timur 75333 &nbsp;|&nbsp;
+      Telp &amp; Fax: +62 548 303 6923 &nbsp;|&nbsp; info@megaperkasajaya.com<br>
+      <span style="font-size:8.5px;opacity:.75;">Proyek: Jasa Konstruksi Pembangunan Tribun Tenis, Basket, Voli &nbsp;·&nbsp; No SPK: 500007572 &nbsp;·&nbsp; Lokasi: Zone III DW PT. Pupuk Kalimantan Timur &nbsp;·&nbsp; Kontrak 180 Hari</span>
+    </div>
+  </div>
+  <div class="ph-r">
+    <div class="ph-brand">MEGA PERKASA JAYA</div>
+    <div class="ph-sub">Konstruksi · Industri · EPC</div>
+  </div>
+</div>
+
+<input type="file" id="logoInp" accept="image/*" style="display:none">
+
+<!-- ════════ TITLE BAND ════════ -->
+<div class="tb">
+  <div class="tb-left">
+    <div class="tb-t">PROJECT OVERVIEW <span>PROGRES PERFORMANCE</span></div>
+    <div class="tb-s">Project Sarana Olahraga · Tribun Tenis, Basket &amp; Voli · Periode Minggu Ke-42 · 13 - 19 Mei 2026</div>
+  </div>
+  <div class="tb-badges">
+    <div class="tbb" onclick="openOverall()" title="Klik untuk edit total plan">
+      <div class="bl">Total Plan</div>
+      <div class="bv" id="bdg-plan">99.72<em>%</em></div>
+      <div class="bu">Cumulative</div>
+    </div>
+    <div class="tbb hl" onclick="openOverall()" title="Klik untuk edit total realisasi">
+      <div class="bl">Total Realisasi</div>
+      <div class="bv" id="bdg-real">78.40<em>%</em></div>
+      <div class="bu">Achievement</div>
+    </div>
+    <div class="tbb">
+      <div class="bl">Deviasi</div>
+      <div class="bv" id="bdg-dev">-8.81<em>%</em></div>
+      <div class="bu">Variance</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════ TABS ════════ -->
+<div id="tabs">
+  <button class="tab act" data-tab="progress" onclick="switchTab('progress')">Progres Performance</button>
+  <button class="tab" data-tab="actionplan" onclick="switchTab('actionplan')">Action Plan / Gantt Chart</button>
+  <div class="tab-spacer"></div>
+  <div class="tab-tools">
+    <button class="cb cb-bl" onclick="window.print()">Cetak / Print</button>
+    <button class="cb cb-b" onclick="exportData()">Export JSON</button>
+    <button class="cb cb-p" onclick="document.getElementById('impInp').click()">Import JSON</button>
+    <input type="file" id="impInp" accept=".json" style="display:none" onchange="importData(event)">
+    <button class="cb cb-r" onclick="resetData()">Reset</button>
+  </div>
+</div>
+
+<!-- ════════ MAIN CONTENT ════════ -->
+<div id="main">
+
+  <!-- ===== PROGRESS PERFORMANCE SECTION ===== -->
+  <section class="sect act" id="sect-progress">
+
+    <!-- Summary cards -->
+    <div class="sum-grid" id="sumGrid"></div>
+
+    <!-- Toolbar -->
+    <div class="tools">
+      <div class="tool-grp">
+        <label>Area</label>
+        <select id="fArea" onchange="renderTable()">
+          <option value="">Semua Area</option>
+          <option value="TENIS">Area Tenis</option>
+          <option value="BASKET">Area Basket</option>
+          <option value="VOLI">Area Voli</option>
+        </select>
+      </div>
+      <div class="tool-grp">
+        <label>EPC</label>
+        <select id="fEpc" onchange="renderTable()">
+          <option value="">Semua EPC</option>
+          <option value="PERSIAPAN">Persiapan</option>
+          <option value="ENGINEERING">Engineering</option>
+          <option value="PROCUREMENT">Procurement</option>
+          <option value="CONSTRUCTION">Construction</option>
+        </select>
+      </div>
+      <div class="tool-grp">
+        <label>Status</label>
+        <select id="fStatus" onchange="renderTable()">
+          <option value="">Semua Status</option>
+          <option value="NA">Belum Ditentukan</option>
+          <option value="PLAN">Direncanakan</option>
+          <option value="PROG">Sedang Berjalan</option>
+          <option value="DONE">Selesai</option>
+          <option value="HOLD">Tertunda / Hold</option>
+          <option value="CRIT">Kritis</option>
+        </select>
+      </div>
+      <div class="tool-grp">
+        <label>Cari</label>
+        <input type="text" id="fSearch" placeholder="Ketik kode atau nama pekerjaan..." oninput="renderTable()">
+      </div>
+      <div class="tool-spc"></div>
+      <button class="btn btn-g" onclick="openItemModal()">+ Tambah Item</button>
+      <button class="btn btn-b" onclick="document.getElementById('fSearch').value='';document.getElementById('fArea').value='';document.getElementById('fEpc').value='';document.getElementById('fStatus').value='';renderTable();">Bersihkan Filter</button>
+    </div>
+
+    <!-- Table -->
+    <div class="tw">
+      <div class="tw-hdr">
+        <div class="tw-hdr-t">Rincian Item Pekerjaan — Progres Performance s/d Minggu Ke-42</div>
+        <div class="tw-hdr-c">Menampilkan <strong id="tblCount">0</strong> dari <strong id="tblTotal">0</strong> item</div>
+      </div>
+      <div class="tbl-scroll">
+        <table class="ptbl">
+          <thead>
+            <tr>
+              <th class="c-no">No</th>
+              <th class="c-code">Kode</th>
+              <th class="c-area">Area</th>
+              <th class="c-epc">EPC</th>
+              <th class="c-name">Jenis Pekerjaan</th>
+              <th class="c-vol">Volume</th>
+              <th class="c-unit">Sat.</th>
+              <th class="c-bobot">Bobot %</th>
+              <th class="c-plan">Plan %</th>
+              <th class="c-real">Real %</th>
+              <th class="c-dev">Deviasi</th>
+              <th class="c-pbar">Progress</th>
+              <th class="c-status">Status</th>
+              <th class="c-act">Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="ptblBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Signature block for printout -->
+    <div class="sign-block">
+      <div style="font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:800;color:var(--navy);letter-spacing:.12em;text-transform:uppercase;text-align:center;margin-bottom:18px;border-bottom:2px solid var(--orange);padding-bottom:10px;">
+        Penanggung Jawab Proyek
+      </div>
+      <div class="sign-grid">
+        <div class="sign-col">
+          <div class="sign-col-t">PT Pupuk Kalimantan Timur</div>
+          <div class="sign-col-n">HENDRA PRIBIA SAPUTRA</div>
+          <div class="sign-col-r">VP Rancang Bangun</div>
+        </div>
+        <div class="sign-col">
+          <div class="sign-col-t">PT Mega Perkasa Jaya</div>
+          <div class="sign-col-n">YULIANTO</div>
+          <div class="sign-col-r">Site Manager</div>
+        </div>
+        <div class="sign-col">
+          <div class="sign-col-t">PT Mega Perkasa Jaya</div>
+          <div class="sign-col-n">ADITYA AKMAL JAVIER</div>
+          <div class="sign-col-r">Site Engineer Manager</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACTION PLAN / GANTT SECTION ===== -->
+  <section class="sect" id="sect-actionplan">
+
+    <div class="tools">
+      <div class="tool-grp">
+        <label>Filter Area</label>
+        <select id="gArea" onchange="renderGantt()">
+          <option value="">Semua Area</option>
+          <option value="TENIS">Area Tenis</option>
+          <option value="BASKET">Area Basket</option>
+          <option value="VOLI">Area Voli</option>
+        </select>
+      </div>
+      <div class="tool-grp">
+        <label>Filter EPC</label>
+        <select id="gEpc" onchange="renderGantt()">
+          <option value="">Semua EPC</option>
+          <option value="PERSIAPAN">Persiapan</option>
+          <option value="ENGINEERING">Engineering</option>
+          <option value="PROCUREMENT">Procurement</option>
+          <option value="CONSTRUCTION">Construction</option>
+        </select>
+      </div>
+      <div class="tool-grp">
+        <label>Pencarian</label>
+        <input type="text" id="gSearch" placeholder="Ketik kode atau nama pekerjaan..." oninput="renderGantt()">
+      </div>
+      <div class="tool-grp">
+        <label>Tanggal Hari Ini</label>
+        <input type="date" id="gToday" value="2026-05-19" onchange="renderGantt()">
+      </div>
+      <div class="tool-spc"></div>
+      <button class="btn btn-bl" onclick="autoFillFromProgress()">Auto-Generate dari Bobot</button>
+      <button class="btn btn-b" onclick="clearAllDates()">Bersihkan Semua Tanggal</button>
+    </div>
+
+    <div class="gantt-wrap">
+      <div class="tw-hdr">
+        <div class="tw-hdr-t">Action Plan — Gantt Chart Periode 1 Mei s/d 30 Juni 2026 (61 Hari)</div>
+        <div class="tw-hdr-c"><strong id="gnCount">0</strong> item pekerjaan dijadwalkan</div>
+      </div>
+      <div class="gantt-info">
+        <span><i class="gi-plan"></i> Plan (Rencana)</span>
+        <span><i class="gi-act-on"></i> Aktual — On Track / Done</span>
+        <span><i class="gi-act-late"></i> Aktual — Terlambat / Late</span>
+        <span><i class="gi-act-crit"></i> Aktual — Kritis</span>
+        <span><i class="gi-today"></i> Garis Hari Ini</span>
+        <span style="margin-left:auto;color:#5a7080;font-size:10.5px;font-weight:700;">Isi tanggal Plan Start &amp; Plan Finish · Bar Gantt otomatis terbentuk</span>
+      </div>
+      <div class="gantt-scroll" id="ganttScroll"></div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ════════ FOOTER ════════ -->
+<div id="pf">
+  <div class="pf-l">
+    <strong>PT MEGA PERKASA JAYA</strong> &nbsp;|&nbsp; Project Overview Progres Performance
+  </div>
+  <div class="pf-c">
+    <div class="pf-fb"><div class="pf-fb-ic">K</div><div class="pf-fb-tx">UTAMAKAN<br>KESELAMATAN</div></div>
+    <div class="pf-fb"><div class="pf-fb-ic">Q</div><div class="pf-fb-tx">KUALITAS<br>TERJAMIN</div></div>
+    <div class="pf-fb"><div class="pf-fb-ic">T</div><div class="pf-fb-tx">TEPAT WAKTU<br>HASIL OPTIMAL</div></div>
+  </div>
+  <div class="pf-r" id="pfStat">Minggu 42 · 13-19 Mei 2026</div>
+</div>
+
+<!-- ════════ MODALS ════════ -->
+<!-- Item edit/add modal -->
+<div class="mbg" id="mItem">
+  <div class="md">
+    <div class="md-t" id="mItemT">Tambah Item Pekerjaan</div>
+    <div class="fgr">
+      <div class="fg"><label>Area</label>
+        <select id="mi-area">
+          <option value="TENIS">Area Tenis</option>
+          <option value="BASKET">Area Basket</option>
+          <option value="VOLI">Area Voli</option>
+        </select>
+      </div>
+      <div class="fg"><label>Jenis EPC</label>
+        <select id="mi-epc">
+          <option value="PERSIAPAN">Persiapan</option>
+          <option value="ENGINEERING">Engineering</option>
+          <option value="PROCUREMENT">Procurement</option>
+          <option value="CONSTRUCTION">Construction</option>
+        </select>
+      </div>
+    </div>
+    <div class="fgr">
+      <div class="fg"><label>Kode Item</label>
+        <input id="mi-code" type="text" placeholder="Mis. C.III.1">
+      </div>
+      <div class="fg"><label>Tipe Baris</label>
+        <select id="mi-parent">
+          <option value="">Item Pekerjaan</option>
+          <option value="true">Header / Parent</option>
+        </select>
+      </div>
+    </div>
+    <div class="fg"><label>Nama / Jenis Pekerjaan</label>
+      <textarea id="mi-name" rows="2" placeholder="Deskripsi item pekerjaan..."></textarea>
+    </div>
+    <div class="fgr">
+      <div class="fg"><label>Volume</label>
+        <input id="mi-vol" type="text" placeholder="Mis. 433.93">
+      </div>
+      <div class="fg"><label>Satuan</label>
+        <input id="mi-unit" type="text" placeholder="Mis. m2, Unit, kg">
+      </div>
+      <div class="fg"><label>Bobot %</label>
+        <input id="mi-bobot" type="number" step="0.01" placeholder="0.00">
+      </div>
+    </div>
+    <div class="fgr">
+      <div class="fg"><label>Plan % (Rencana)</label>
+        <input id="mi-plan" type="number" step="0.01" placeholder="0.00">
+      </div>
+      <div class="fg"><label>Realisasi %</label>
+        <input id="mi-real" type="number" step="0.01" placeholder="0.00">
+      </div>
+      <div class="fg"><label>Deviasi (auto)</label>
+        <input id="mi-dev" type="number" step="0.01" readonly style="opacity:.7;">
+      </div>
+    </div>
+    <div class="fg"><label>Status Manual (opsional)</label>
+      <select id="mi-status">
+        <option value="">Otomatis dari Realisasi vs Plan</option>
+        <option value="NA">Belum Ditentukan</option>
+        <option value="PLAN">Direncanakan</option>
+        <option value="PROG">Sedang Berjalan</option>
+        <option value="DONE">Selesai</option>
+        <option value="HOLD">Tertunda / Hold</option>
+        <option value="CRIT">Kritis</option>
+      </select>
+    </div>
+    <div class="fg"><label>Keterangan (opsional)</label>
+      <textarea id="mi-ket" rows="2" placeholder="Catatan tambahan..."></textarea>
+    </div>
+    <div class="ma">
+      <button class="mb mb-r" id="mIDelBtn" onclick="deleteItem()" style="margin-right:auto;">Hapus</button>
+      <button class="mb mb-d" onclick="closeM('mItem')">Batal</button>
+      <button class="mb mb-o" onclick="saveItem()">Simpan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Overall edit modal -->
+<div class="mbg" id="mOverall">
+  <div class="md">
+    <div class="md-t">Edit Rekapitulasi Total Proyek</div>
+    <div class="fgr">
+      <div class="fg"><label>Total Plan %</label>
+        <input id="mo-plan" type="number" step="0.01"></div>
+      <div class="fg"><label>Total Realisasi %</label>
+        <input id="mo-real" type="number" step="0.01"></div>
+      <div class="fg"><label>Deviasi</label>
+        <input id="mo-dev" type="number" step="0.01" readonly style="opacity:.7;"></div>
+    </div>
+    <div style="font-size:10.5px;color:#7d8c9c;margin-bottom:10px;line-height:1.5;">
+      Rekap per area: <strong style="color:#aaa;">Tenis</strong>, <strong style="color:#aaa;">Basket</strong>, <strong style="color:#aaa;">Voli</strong> tersedia di kartu ringkasan — klik kartu untuk mengedit langsung.
+    </div>
+    <div class="ma">
+      <button class="mb mb-d" onclick="closeM('mOverall')">Batal</button>
+      <button class="mb mb-o" onclick="saveOverall()">Simpan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Area summary edit modal -->
+<div class="mbg" id="mAreaSum">
+  <div class="md">
+    <div class="md-t" id="mAreaSumT">Edit Ringkasan Area</div>
+    <div class="fgr">
+      <div class="fg"><label>Total Plan %</label>
+        <input id="mas-plan" type="number" step="0.01"></div>
+      <div class="fg"><label>Total Realisasi %</label>
+        <input id="mas-real" type="number" step="0.01"></div>
+      <div class="fg"><label>Deviasi</label>
+        <input id="mas-dev" type="number" step="0.01" readonly style="opacity:.7;"></div>
+    </div>
+    <div class="ma">
+      <button class="mb mb-d" onclick="closeM('mAreaSum')">Batal</button>
+      <button class="mb mb-o" onclick="saveAreaSum()">Simpan</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+
+<script>
+/* ═══════════════════════════════════════════════════════════
+   DATA EKSTRAKSI PDF WEEKLY REPORT MINGGU 42
+   Periode 13 Mei 2026 s.d 19 Mei 2026
+   ═══════════════════════════════════════════════════════════ */
+const SEED_DATA = [
+
+  /* ───────────── AREA TENIS ───────────── */
+  /* A. PERSIAPAN */
+  {area:'TENIS',epc:'PERSIAPAN',code:'A',name:'PERSIAPAN',vol:'',unit:'',bobot:2.00,planTotal:2.00,realTotal:2.00,deviasi:0.00,parent:true},
+
+  /* B. ENGINEERING */
+  {area:'TENIS',epc:'ENGINEERING',code:'B',name:'ENGINEERING',vol:'',unit:'',bobot:1.00,planTotal:1.00,realTotal:0.91,deviasi:-0.09,parent:true},
+  {area:'TENIS',epc:'ENGINEERING',code:'B.I',name:'Pekerjaan Engineering',vol:'',unit:'',bobot:1.00,planTotal:1.00,realTotal:0.91,deviasi:-0.09},
+
+  /* C. PROCUREMENT */
+  {area:'TENIS',epc:'PROCUREMENT',code:'C',name:'PROCUREMENT',vol:'',unit:'',bobot:72.00,planTotal:72.00,realTotal:54.61,deviasi:-17.39,parent:true},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.I',name:'Pekerjaan Tanah',vol:'',unit:'',bobot:0.42,planTotal:0.42,realTotal:0.42,deviasi:0.00},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.II',name:'Pekerjaan Beton',vol:'',unit:'',bobot:17.51,planTotal:17.51,realTotal:17.48,deviasi:-0.02},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.III',name:'Pekerjaan Pasangan',vol:'',unit:'',bobot:15.15,planTotal:15.15,realTotal:6.81,deviasi:-8.35,parent:true},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.III.1',name:'Pasang lantai granite uk. 60x60 cm motif glossy/polished mortar camp. 1:4, granite tile merek Granito setara & nat Sika Tile Grout (Lt 1, Lt 2, Teras & Tangga + step nose granite)',vol:433.93,unit:'m2',bobot:1.97,planTotal:1.97,realTotal:1.68,deviasi:-0.30},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.III.2',name:'Pasang lantai SPC area lantai 1',vol:37.00,unit:'m2',bobot:0.18,planTotal:0.18,realTotal:0.15,deviasi:-0.04},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.III.4',name:'Pasang dinding kaca tempered 12 mm (tribun & fasad)',vol:157.12,unit:'m2',bobot:3.25,planTotal:3.25,realTotal:0,deviasi:-3.25},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.III.5',name:'Kusen type H.4x10 cm tebal 1 mm, finishing anodize black color area kaca depan bawah',vol:81.68,unit:'m',bobot:0.17,planTotal:0.17,realTotal:0.10,deviasi:-0.07},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.III.6',name:'Pasang railing tangga kaca, tiang spigot 16 cm 304, pegangan 4x4 cm 304 & kaca tempered 10 mm (Lantai 2)',vol:148.58,unit:'m2',bobot:3.86,planTotal:3.86,realTotal:0,deviasi:-3.86},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.III.9',name:'Pasang backdrop & wall treatment lapis multiplek + finishing HPL',vol:106.81,unit:'m2',bobot:0.58,planTotal:0.58,realTotal:0,deviasi:-0.58},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.III.10',name:'Pasang rumput gajah metode gebalan, urugan top soil 10cm + pupuk organik, penahan tanah siring kayu kapur 5/7 cm + plywood 9mm lebar 20cm',vol:107.46,unit:'m2',bobot:0.25,planTotal:0.25,realTotal:0,deviasi:-0.25},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.IV',name:'Pekerjaan Plafon',vol:'',unit:'',bobot:0.52,planTotal:0.52,realTotal:0.30,deviasi:-0.22,parent:true},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.IV.1',name:'Pasang rangka plafon hollow 20x40x0.4 mm & penggantung plafon besi Ø12 mm (Lantai 2 & Kanopy)',vol:403.08,unit:'m2',bobot:0.30,planTotal:0.30,realTotal:0.21,deviasi:-0.09},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.IV.2',name:'Pasang plafon gypsum board tebal 9 mm (Knauf, Jayaboard, Elephant, Aplus, Selenite setara), finishing textile tape & kompon gypsum (Lt 2 & Kanopy)',vol:403.08,unit:'m2',bobot:0.22,planTotal:0.22,realTotal:0.09,deviasi:-0.13},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.V',name:'Pekerjaan Alat Penggantung',vol:'',unit:'',bobot:1.33,planTotal:1.33,realTotal:0,deviasi:-1.33,parent:true},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.V.1',name:'Pasang pintu alumunium uk. 900x2050 mm, kusen H.4x10 cm anodize black diperkuat kayu kapur 4x10 cm, panel aluminium, engsel Dekkson/Rafes, handle matt black + stopper Dekkson',vol:8.00,unit:'Unit',bobot:0.31,planTotal:0.31,realTotal:0,deviasi:-0.31},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.V.2',name:'Pasang pintu kaca double uk. 1900x2050 mm, kusen aluminium H.4x10 cm anodize black, kaca tempered 12 mm + stiker sandblast, engsel patch fitting + floor hinge Dekkson/Rafes, pull handle',vol:3.00,unit:'Unit',bobot:0.40,planTotal:0.40,realTotal:0,deviasi:-0.40},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.V.3',name:'Pasang pintu kaca single uk. 900x2050 mm, kusen aluminium H.4x10 cm anodize black, kaca tempered 12 mm + stiker sandblast, engsel patch fitting + floor hinge Dekkson/Rafes, pull handle',vol:9.00,unit:'Unit',bobot:0.62,planTotal:0.62,realTotal:0,deviasi:-0.62},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.VI',name:'Pekerjaan Besi/Baja',vol:'',unit:'',bobot:5.33,planTotal:5.33,realTotal:5.33,deviasi:0.00},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.VII',name:'Pekerjaan Atap & Dinding',vol:'',unit:'',bobot:12.14,planTotal:12.14,realTotal:12.14,deviasi:0.00},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.VIII',name:'Pekerjaan Pengecatan',vol:'',unit:'',bobot:3.10,planTotal:3.10,realTotal:1.99,deviasi:-1.11,parent:true},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.VIII.1',name:'Cat dasar alkali sealer, merek Dulux/Jotun setara (Tribun lantai & Lantai 2)',vol:1815.36,unit:'m2',bobot:0.15,planTotal:0.15,realTotal:0.12,deviasi:-0.03},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.VIII.2',name:'Cat emulsion, merek Dulux/Jotun setara (Tribun lantai & Lantai 2)',vol:1815.36,unit:'m2',bobot:1.05,planTotal:1.05,realTotal:0.84,deviasi:-0.21},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.VIII.3',name:'Cat plafon danabrite, merek Dulux/Jotun setara',vol:403.08,unit:'m2',bobot:0.17,planTotal:0.17,realTotal:0.14,deviasi:-0.03},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.VIII.4',name:'Pengecatan lantai tribun menggunakan Jotafloor SF Primer setara',vol:363.16,unit:'m2',bobot:0.38,planTotal:0.38,realTotal:0,deviasi:-0.38},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.VIII.5',name:'Pengecatan lantai tribun menggunakan Jotafloor TC E RAL 5090 Grey Frost setara',vol:363.16,unit:'m2',bobot:0.46,planTotal:0.46,realTotal:0,deviasi:-0.46},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.IX',name:'Pekerjaan Furniture',vol:'',unit:'',bobot:4.38,planTotal:4.38,realTotal:2.63,deviasi:-1.75,parent:true},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.IX.1',name:'Kursi Tribun HDPE Ukuran 40x43x34 cm termasuk aksesoris (tipe material sesuai spesifikasi)',vol:264.00,unit:'Unit',bobot:3.17,planTotal:3.17,realTotal:1.90,deviasi:-1.27},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.IX.2',name:'Kursi VIP (KARA SOFA 1S) Specification D (mm): W910 x D890 x H940 - Seat Height 420',vol:4.00,unit:'Unit',bobot:0.42,planTotal:0.42,realTotal:0.25,deviasi:-0.17},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.IX.3',name:'Kursi Tamu VIP (Heim Studio MAUI Sofa Aksen 1 Dudukan Krem) 89 x 81 x 75 CM Design Japandi Modern',vol:10.00,unit:'Unit',bobot:0.60,planTotal:0.60,realTotal:0.36,deviasi:-0.24},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.IX.4',name:'Kursi Pendamping (Informa Salzano Kursi Lounge - Hijau) konstruksi rangka kuat & kokoh, bantalan dudukan + sandaran',vol:5.00,unit:'Unit',bobot:0.19,planTotal:0.19,realTotal:0.11,deviasi:-0.08},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.X',name:'Pekerjaan Sanitasi & Sanitair',vol:'',unit:'',bobot:0.64,planTotal:0.64,realTotal:0.59,deviasi:-0.04},
+  {area:'TENIS',epc:'PROCUREMENT',code:'C.XI',name:'Pekerjaan Listrik',vol:'',unit:'',bobot:11.47,planTotal:11.47,realTotal:6.92,deviasi:-4.56},
+
+  /* D. CONSTRUCTION */
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D',name:'CONSTRUCTION',vol:'',unit:'',bobot:25.00,planTotal:25.00,realTotal:19.92,deviasi:-5.08,parent:true},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.I',name:'Pekerjaan Bongkaran',vol:'',unit:'',bobot:4.36,planTotal:4.36,realTotal:4.36,deviasi:0.00},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.II',name:'Pekerjaan Tanah',vol:'',unit:'',bobot:0.81,planTotal:0.81,realTotal:0.81,deviasi:0.00},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.III',name:'Pekerjaan Beton',vol:'',unit:'',bobot:6.00,planTotal:6.00,realTotal:5.82,deviasi:-0.18},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV',name:'Pekerjaan Pasangan',vol:'',unit:'',bobot:5.75,planTotal:5.75,realTotal:3.91,deviasi:-1.84,parent:true},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV.2',name:'Pasang lantai SPC area lantai 1',vol:37.00,unit:'m2',bobot:0.03,planTotal:0.03,realTotal:0,deviasi:-0.03},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV.3',name:'Pasang dinding batako lubang strength 20kg/cm², mortar camp 1:4 stek Ø12-600mm (Lt 1, Lt 2 & Rollag)',vol:925.86,unit:'m2',bobot:1.01,planTotal:1.01,realTotal:0.98,deviasi:-0.03},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV.4',name:'Pasang dinding kaca tempered 12 mm (tribun & fasad)',vol:157.12,unit:'m2',bobot:0.23,planTotal:0.23,realTotal:0,deviasi:-0.23},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV.5',name:'Kusen type H.4x10 cm tebal 1 mm, finishing anodize black color area kaca depan bawah',vol:81.68,unit:'m',bobot:0.04,planTotal:0.04,realTotal:0.03,deviasi:-0.01},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV.6',name:'Pasang railing tangga kaca, tiang spigot 16 cm 304, pegangan 4x4 cm 304 & kaca tempered 10 mm (Lantai 2)',vol:148.58,unit:'m2',bobot:1.19,planTotal:1.19,realTotal:0,deviasi:-1.19},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV.7',name:'Plasteran 1:4 tebal 15 mm (Lantai 1, Lantai 2 & Taman)',vol:1815.36,unit:'m2',bobot:1.09,planTotal:1.09,realTotal:1.06,deviasi:-0.03},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV.8',name:'Acian (Lantai 1, Lantai 2 & Taman)',vol:1815.36,unit:'m2',bobot:1.06,planTotal:1.06,realTotal:1.03,deviasi:-0.03},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV.9',name:'Pasang backdrop & wall treatment lapis multiplek + finishing HPL',vol:106.81,unit:'m2',bobot:0.26,planTotal:0.26,realTotal:0,deviasi:-0.26},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IV.10',name:'Pasang rumput gajah metode gebalan, urugan top soil 10cm + pupuk organik, penahan tanah siring kayu kapur 5/7 cm + plywood 9mm lebar 20cm',vol:107.46,unit:'m2',bobot:0.03,planTotal:0.03,realTotal:0,deviasi:-0.03},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.V',name:'Pekerjaan Plafon',vol:'',unit:'',bobot:0.33,planTotal:0.33,realTotal:0.28,deviasi:-0.05},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.VI',name:'Pekerjaan Alat Penggantung',vol:'',unit:'',bobot:0.20,planTotal:0.20,realTotal:0,deviasi:-0.20},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.VII',name:'Pekerjaan Besi/Baja',vol:'',unit:'',bobot:1.21,planTotal:1.21,realTotal:1.21,deviasi:0.00},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.VIII',name:'Pekerjaan Atap & Dinding',vol:'',unit:'',bobot:1.71,planTotal:1.71,realTotal:1.35,deviasi:-0.36,parent:true},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.VIII.4',name:'Pelapis dinding ACP 4 mm PVDP + rangka (Fasad & Kanopi)',vol:710.17,unit:'m2',bobot:0.90,planTotal:0.90,realTotal:0.54,deviasi:-0.36},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IX',name:'Pekerjaan Pengecatan',vol:'',unit:'',bobot:2.39,planTotal:2.39,realTotal:1.27,deviasi:-1.11,parent:true},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IX.1',name:'Cat dasar alkali sealer, merek Dulux/Jotun setara (Tribun lantai & Lantai 2)',vol:1815.36,unit:'m2',bobot:0.51,planTotal:0.51,realTotal:0.15,deviasi:-0.36},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IX.2',name:'Cat emulsion, merek Dulux/Jotun setara (Tribun lantai & Lantai 2)',vol:1815.36,unit:'m2',bobot:0.51,planTotal:0.51,realTotal:0.15,deviasi:-0.36},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IX.3',name:'Cat plafon danabrite, merek Dulux/Jotun setara',vol:403.08,unit:'m2',bobot:0.11,planTotal:0.11,realTotal:0.03,deviasi:-0.08},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IX.4',name:'Pengecatan lantai tribun menggunakan Jotafloor SF Primer setara',vol:363.16,unit:'m2',bobot:0.23,planTotal:0.23,realTotal:0.07,deviasi:-0.16},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.IX.5',name:'Pengecatan lantai tribun menggunakan Jotafloor TC E RAL 5090 Grey Frost setara',vol:363.16,unit:'m2',bobot:0.23,planTotal:0.23,realTotal:0.07,deviasi:-0.16},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.X',name:'Pekerjaan Furniture',vol:'',unit:'',bobot:0.48,planTotal:0.48,realTotal:0,deviasi:-0.48,parent:true},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.X.1',name:'Kursi Tribun HDPE Ukuran 40x43x34 cm termasuk aksesoris',vol:264.00,unit:'Unit',bobot:0.44,planTotal:0.44,realTotal:0,deviasi:-0.44},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.X.2',name:'Kursi VIP (KARA SOFA 1S) W910 x D890 x H940 - Seat Height 420',vol:4.00,unit:'Unit',bobot:0.01,planTotal:0.01,realTotal:0,deviasi:-0.01},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.X.3',name:'Kursi Tamu VIP (Heim Studio MAUI Sofa Aksen 1 Dudukan Krem) 89 x 81 x 75 CM',vol:10.00,unit:'Unit',bobot:0.02,planTotal:0.02,realTotal:0,deviasi:-0.02},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.X.4',name:'Kursi Pendamping (Informa Salzano Kursi Lounge - Hijau)',vol:5.00,unit:'Unit',bobot:0.01,planTotal:0.01,realTotal:0,deviasi:-0.01},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.XI',name:'Pekerjaan Sanitasi & Sanitair',vol:'',unit:'',bobot:0.14,planTotal:0.14,realTotal:0.12,deviasi:-0.02},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.XII',name:'Pekerjaan Listrik',vol:'',unit:'',bobot:1.56,planTotal:1.56,realTotal:0.72,deviasi:-0.84},
+  {area:'TENIS',epc:'CONSTRUCTION',code:'D.XIII',name:'Pekerjaan Lain - Lain',vol:'',unit:'',bobot:0.08,planTotal:0.08,realTotal:0.07,deviasi:0.00},
+
+  /* ───────────── AREA BASKET ───────────── */
+  /* A. PERSIAPAN */
+  {area:'BASKET',epc:'PERSIAPAN',code:'A',name:'PERSIAPAN',vol:'',unit:'',bobot:2.00,planTotal:2.00,realTotal:1.94,deviasi:-0.06,parent:true},
+  {area:'BASKET',epc:'PERSIAPAN',code:'A.I',name:'Pekerjaan Persiapan',vol:'',unit:'',bobot:2.00,planTotal:2.00,realTotal:1.94,deviasi:-0.06},
+
+  /* B. ENGINEERING */
+  {area:'BASKET',epc:'ENGINEERING',code:'B',name:'ENGINEERING',vol:'',unit:'',bobot:1.00,planTotal:1.00,realTotal:0.88,deviasi:-0.12,parent:true},
+  {area:'BASKET',epc:'ENGINEERING',code:'B.I',name:'Pekerjaan Engineering',vol:'',unit:'',bobot:1.00,planTotal:1.00,realTotal:0.88,deviasi:-0.12},
+
+  /* C. PROCUREMENT */
+  {area:'BASKET',epc:'PROCUREMENT',code:'C',name:'PROCUREMENT',vol:'',unit:'',bobot:72.00,planTotal:72.00,realTotal:65.12,deviasi:-6.88,parent:true},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.I',name:'Pekerjaan Tanah',vol:'',unit:'',bobot:0.30,planTotal:0.30,realTotal:0.30,deviasi:0.00},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.II',name:'Pekerjaan Beton',vol:'',unit:'',bobot:7.57,planTotal:7.57,realTotal:6.69,deviasi:-0.88},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.III',name:'Pekerjaan Pasangan',vol:'',unit:'',bobot:1.03,planTotal:1.03,realTotal:0.12,deviasi:-0.91,parent:true},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.III.1',name:'Pasang dinding kaca railing Dania Frost type Twinlite Frost tebal 5 mm',vol:47.40,unit:'m2',bobot:0.84,planTotal:0.84,realTotal:0,deviasi:-0.84},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.III.2',name:'Pasang railing tribun hollow galvanis uk 40x40 cm tebal 1 mm',vol:141.76,unit:'m',bobot:0.07,planTotal:0.07,realTotal:0,deviasi:-0.07},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.IV',name:'Pekerjaan Besi/Baja',vol:'',unit:'',bobot:15.63,planTotal:15.63,realTotal:15.63,deviasi:0.00},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.V',name:'Pekerjaan Atap & Dinding',vol:'',unit:'',bobot:29.90,planTotal:29.90,realTotal:29.07,deviasi:-0.83},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.VI',name:'Pekerjaan Pengecatan',vol:'',unit:'',bobot:3.56,planTotal:3.56,realTotal:3.36,deviasi:-0.19},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.VII',name:'Pekerjaan Pelengkap',vol:'',unit:'',bobot:4.97,planTotal:4.97,realTotal:2.98,deviasi:-1.99},
+  {area:'BASKET',epc:'PROCUREMENT',code:'C.VIII',name:'Pekerjaan Listrik',vol:'',unit:'',bobot:9.03,planTotal:9.03,realTotal:6.96,deviasi:-2.07},
+
+  /* D. CONSTRUCTION */
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D',name:'CONSTRUCTION',vol:'',unit:'',bobot:25.00,planTotal:25.00,realTotal:21.61,deviasi:-3.39,parent:true},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.I',name:'Pekerjaan Bongkaran',vol:'',unit:'',bobot:1.17,planTotal:1.17,realTotal:1.17,deviasi:0.00},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.II',name:'Pekerjaan Tanah',vol:'',unit:'',bobot:0.61,planTotal:0.61,realTotal:0.61,deviasi:0.00},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.III',name:'Pekerjaan Beton',vol:'',unit:'',bobot:2.46,planTotal:2.46,realTotal:2.38,deviasi:-0.08},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.IV',name:'Pekerjaan Pasangan',vol:'',unit:'',bobot:0.55,planTotal:0.55,realTotal:0.37,deviasi:-0.19,parent:true},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.IV.1',name:'Pasang dinding kaca railing Dania Frost type Twinlite Frost tebal 5 mm',vol:47.40,unit:'m2',bobot:0.15,planTotal:0.15,realTotal:0,deviasi:-0.15},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.IV.2',name:'Pasang railing tribun hollow galvanis uk 40x40 cm tebal 1 mm',vol:141.76,unit:'m',bobot:0.04,planTotal:0.04,realTotal:0,deviasi:-0.04},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.V',name:'Pekerjaan Besi/Baja',vol:'',unit:'',bobot:6.91,planTotal:6.91,realTotal:6.91,deviasi:0.00},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.VI',name:'Pekerjaan Atap & Dinding',vol:'',unit:'',bobot:11.26,planTotal:11.26,realTotal:8.91,deviasi:-2.35,parent:true},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.VI.4',name:'Pelapis dinding & gate menggunakan ACP 4 mm PVDP + rangka hollow 40x40 cm tebal 1 mm',vol:2427.50,unit:'m2',bobot:8.80,planTotal:8.80,realTotal:6.60,deviasi:-2.20},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.VI.5',name:'Kisi-kisi dinding alumunium (spesifikasi by Vendor)',vol:90.58,unit:'m2',bobot:0.25,planTotal:0.25,realTotal:0.10,deviasi:-0.15},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.VI.9',name:'Roof drain stainless steel 4" merek San\'ei setara',vol:2.00,unit:'ea',bobot:0.00,planTotal:0.00,realTotal:0.00,deviasi:0.00},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.VI.10',name:'Clamp talang besi L.40x40x4 mm + plat strip uk. 30x3 mm + aksesoris baut finishing coating',vol:2.00,unit:'set',bobot:0.00,planTotal:0.00,realTotal:0.00,deviasi:0.00},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.VII',name:'Pekerjaan Pengecatan',vol:'',unit:'',bobot:0.93,planTotal:0.93,realTotal:0.83,deviasi:-0.10},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.VIII',name:'Pekerjaan Pelengkap',vol:'',unit:'',bobot:0.38,planTotal:0.38,realTotal:0,deviasi:-0.38},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.IX',name:'Pekerjaan Listrik',vol:'',unit:'',bobot:0.71,planTotal:0.71,realTotal:0.43,deviasi:-0.27},
+  {area:'BASKET',epc:'CONSTRUCTION',code:'D.X',name:'Pekerjaan Lain - Lain',vol:'',unit:'',bobot:0.03,planTotal:0.03,realTotal:0.01,deviasi:-0.02},
+
+  /* ───────────── AREA VOLI ───────────── */
+  /* A. PERSIAPAN */
+  {area:'VOLI',epc:'PERSIAPAN',code:'A',name:'PERSIAPAN',vol:'',unit:'',bobot:2.00,planTotal:1.96,realTotal:1.44,deviasi:-0.53,parent:true},
+  {area:'VOLI',epc:'PERSIAPAN',code:'A.I',name:'Pekerjaan Persiapan',vol:'',unit:'',bobot:2.00,planTotal:1.96,realTotal:1.44,deviasi:-0.53},
+
+  /* B. ENGINEERING */
+  {area:'VOLI',epc:'ENGINEERING',code:'B',name:'ENGINEERING',vol:'',unit:'',bobot:1.00,planTotal:1.00,realTotal:0.84,deviasi:-0.16,parent:true},
+  {area:'VOLI',epc:'ENGINEERING',code:'B.I',name:'Pekerjaan Engineering',vol:'',unit:'',bobot:1.00,planTotal:1.00,realTotal:0.84,deviasi:-0.16},
+
+  /* C. PROCUREMENT */
+  {area:'VOLI',epc:'PROCUREMENT',code:'C',name:'PROCUREMENT',vol:'',unit:'',bobot:72.00,planTotal:71.30,realTotal:48.83,deviasi:-22.47,parent:true},
+  /* C.a Pembangunan Lapangan Voli */
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a',name:'Pembangunan Lapangan Voli',vol:'',unit:'',bobot:53.60,planTotal:52.90,realTotal:41.78,deviasi:-11.12,parent:true},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.I',name:'Pekerjaan Tanah',vol:'',unit:'',bobot:0.86,planTotal:0.86,realTotal:0.86,deviasi:0.00},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.II',name:'Pekerjaan Beton',vol:'',unit:'',bobot:9.83,planTotal:9.83,realTotal:9.25,deviasi:-0.57},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.III',name:'Pekerjaan Lapangan voli',vol:'',unit:'',bobot:6.92,planTotal:6.92,realTotal:0.68,deviasi:-6.24,parent:true},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.III.1.1',name:'Lapisan Permukaan (Surface Layer) Silicone Polyurethane',vol:700.00,unit:'m2',bobot:4.52,planTotal:4.52,realTotal:0.27,deviasi:-4.25},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.III.1.2',name:'Vinyl Portable Lapangan Volleyball termasuk garis lapangan',vol:162.00,unit:'m2',bobot:0.39,planTotal:0.39,realTotal:0.16,deviasi:-0.24},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.III.2',name:'Pagar Lapangan voli',vol:311.84,unit:'m2',bobot:0.32,planTotal:0.32,realTotal:0.06,deviasi:-0.25},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.III.3',name:'Tiang net termasuk Kursi wasit',vol:1.00,unit:'Unit',bobot:0.06,planTotal:0.06,realTotal:0.03,deviasi:-0.04},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.III.4',name:'Kursi pemain voli',vol:32.00,unit:'Unit',bobot:0.40,planTotal:0.40,realTotal:0.04,deviasi:-0.36},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.III.5',name:'Kursi tribun',vol:228.00,unit:'Unit',bobot:1.23,planTotal:1.23,realTotal:0.12,deviasi:-1.10},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.IV',name:'Pekerjaan Pasangan',vol:'',unit:'',bobot:5.07,planTotal:4.37,realTotal:4.19,deviasi:-0.18},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.V',name:'Pekerjaan Lantai dan Dinding',vol:'',unit:'',bobot:0.54,planTotal:0.54,realTotal:0.16,deviasi:-0.38,parent:true},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.V.1',name:'Pekerjaan Pasang Lantai granite (tipe tekstur halus sesuai gambar desain)',vol:88.46,unit:'m2',bobot:0.17,planTotal:0.17,realTotal:0.05,deviasi:-0.12},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.V.2',name:'Pekerjaan Pasang Lantai granite (tipe tekstur kasar sesuai gambar desain)',vol:43.60,unit:'m2',bobot:0.08,planTotal:0.08,realTotal:0.03,deviasi:-0.06},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.V.3',name:'Pekerjaan Pasang Dinding granite (tipe tekstur halus sesuai gambar desain)',vol:155.71,unit:'m2',bobot:0.29,planTotal:0.29,realTotal:0.09,deviasi:-0.20},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.VI',name:'Pekerjaan Alat Penggantung',vol:'',unit:'',bobot:0.56,planTotal:0.56,realTotal:0,deviasi:-0.56,parent:true},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.VI.1',name:'Pasang partisi & pintu frameless ruang penunjang, pintu double dan partisi kaca',vol:1.00,unit:'unit',bobot:0.19,planTotal:0.19,realTotal:0,deviasi:-0.19},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.VI.2',name:'Pasang pintu ke lapangan olahraga, pintu double hidden door',vol:1.00,unit:'unit',bobot:0.05,planTotal:0.05,realTotal:0,deviasi:-0.05},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.VI.3',name:'Pasang partisi & pintu frameless pintu utama loby, pintu double dan partisi kaca',vol:1.00,unit:'unit',bobot:0.27,planTotal:0.27,realTotal:0,deviasi:-0.27},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.VI.4',name:'Pasang pintu toilet, pintu single hidden door material plywood fin. hpl rangka kayu',vol:2.00,unit:'unit',bobot:0.06,planTotal:0.06,realTotal:0,deviasi:-0.06},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.VII',name:'Pekerjaan Besi/Baja',vol:'',unit:'',bobot:14.33,planTotal:14.33,realTotal:14.33,deviasi:0.00},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.VIII',name:'Pekerjaan Atap Tribun',vol:'',unit:'',bobot:4.49,planTotal:4.49,realTotal:4.49,deviasi:0.00},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.IX',name:'Pengadaan Peralatan Pendukung Lapangan',vol:'',unit:'',bobot:1.95,planTotal:1.95,realTotal:1.17,deviasi:-0.78},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.X',name:'Pekerjaan Pengecatan',vol:'',unit:'',bobot:3.89,planTotal:3.89,realTotal:3.36,deviasi:-0.53,parent:true},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.X.1.1',name:'Cat alkali sealer (sisi dalam) merek Dulux/Jotun setara',vol:385.09,unit:'m2',bobot:0.01,planTotal:0.01,realTotal:0,deviasi:-0.01},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.X.1.2',name:'Cat Emulsion merk Dulux setara',vol:385.09,unit:'m2',bobot:0.07,planTotal:0.07,realTotal:0,deviasi:-0.07},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.X.2.1',name:'Cat alkali sealer (sisi luar) merek Dulux/Jotun setara',vol:599.02,unit:'m2',bobot:0.02,planTotal:0.02,realTotal:0,deviasi:-0.02},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.X.2.2',name:'Cat dinding luar weather shield',vol:599.02,unit:'m2',bobot:0.15,planTotal:0.15,realTotal:0,deviasi:-0.15},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.X.3.1',name:'Pengecatan menggunakan Jotafloor SF Primer setara',vol:284.63,unit:'m2',bobot:0.13,planTotal:0.13,realTotal:0,deviasi:-0.13},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.X.3.2',name:'Jotafloor TC E RAL 5090 Grey Frost setara',vol:284.63,unit:'m2',bobot:0.15,planTotal:0.15,realTotal:0,deviasi:-0.15},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI',name:'Pekerjaan Sanitasi dan Sanitair',vol:'',unit:'',bobot:0.91,planTotal:0.91,realTotal:0.66,deviasi:-0.25,parent:true},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.3.5',name:'Biofil dan Accesoris kapasitas 2 m³, 2000x1000, Inlet 4" & Outlet 4"',vol:1.00,unit:'Ea',bobot:0.04,planTotal:0.04,realTotal:0.02,deviasi:-0.02},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.4.1',name:'Wastafel Vessel counter lavatory 1 Tap Hole, dia 430mm Tinggi 130mm + Kran Single Lever Lavatory Faucet',vol:4.00,unit:'Unit',bobot:0.10,planTotal:0.10,realTotal:0.07,deviasi:-0.03},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.4.2',name:'Shower Hand shower set with spout (tipe sesuai spesifikasi teknis)',vol:2.00,unit:'Ea',bobot:0.02,planTotal:0.02,realTotal:0.01,deviasi:-0.01},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.4.3',name:'Kloset duduk Dual flush, Rough in 305mm',vol:6.00,unit:'Unit',bobot:0.24,planTotal:0.24,realTotal:0.17,deviasi:-0.07},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.4.4',name:'Urinoir Material Keramik, Wall hung',vol:4.00,unit:'Unit',bobot:0.08,planTotal:0.08,realTotal:0.06,deviasi:-0.02},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.4.5',name:'Floor Drain Stainless steel with square flange',vol:11.00,unit:'Ea',bobot:0.03,planTotal:0.03,realTotal:0.02,deviasi:-0.01},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.4.6',name:'Jet Shower Shower Spray With Safety Valve, Chrome',vol:6.00,unit:'Ea',bobot:0.04,planTotal:0.04,realTotal:0.03,deviasi:-0.01},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.4.7',name:'Partisi Urinoir Pembatas Urinal Phenolic Board',vol:4.00,unit:'Unit',bobot:0.04,planTotal:0.04,realTotal:0.02,deviasi:-0.01},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.4.8',name:'Cermin Dinding Kamar Mandi',vol:4.00,unit:'Ea',bobot:0.03,planTotal:0.03,realTotal:0.02,deviasi:-0.01},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XI.4.9',name:'Loker ruang ganti',vol:8.00,unit:'Unit',bobot:0.18,planTotal:0.18,realTotal:0.13,deviasi:-0.05},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.a.XII',name:'Pekerjaan Listrik',vol:'',unit:'',bobot:4.25,planTotal:4.25,realTotal:2.63,deviasi:-1.62},
+  /* C.b Pekerjaan Jalan Akses dan Modifikasi Parkiran DW */
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b',name:'Pekerjaan Jalan Akses dan Modifikasi Parkiran DW',vol:'',unit:'',bobot:18.40,planTotal:18.40,realTotal:7.05,deviasi:-11.35,parent:true},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.I',name:'Pekerjaan Tanah',vol:'',unit:'',bobot:0.44,planTotal:0.44,realTotal:0.44,deviasi:0.00},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II',name:'Pekerjaan Perkerasan Jalan dan Pendukungnya',vol:'',unit:'',bobot:9.84,planTotal:9.84,realTotal:3.02,deviasi:-6.82,parent:true},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II.2.1',name:'Lapis primecoat 1.4 lt/m² & Lapisan jalan aspal hotmix / AC WC tebal 4 cm',vol:4942.09,unit:'m²',bobot:5.83,planTotal:5.83,realTotal:0,deviasi:-5.83},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II.3.1',name:'Cor Beton (Perbaikan Jalan beton)',vol:3.75,unit:'m³',bobot:0.04,planTotal:0.04,realTotal:0,deviasi:-0.04},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II.4.2.1',name:'Cor beton (saluran jalan+penutup)',vol:6.79,unit:'m³',bobot:0.08,planTotal:0.08,realTotal:0,deviasi:-0.08},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II.4.3.1',name:'Pipa HDPE termasuk fitting',vol:250.80,unit:'m\'',bobot:0.03,planTotal:0.03,realTotal:0,deviasi:-0.03},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II.4.4.1',name:'Cor beton (manhole jalan)',vol:3.31,unit:'m³',bobot:0.04,planTotal:0.04,realTotal:0,deviasi:-0.04},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II.4.4.2',name:'Besi tul. beton (manhole jalan)',vol:330.79,unit:'kg',bobot:0.03,planTotal:0.03,realTotal:0.02,deviasi:-0.01},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II.4.4.3',name:'Begisting (manhole jalan)',vol:36.99,unit:'m²',bobot:0.01,planTotal:0.01,realTotal:0.01,deviasi:0.00},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II.5.4.4',name:'Pekerjaan kanstin',vol:960.00,unit:'m\'',bobot:0.81,planTotal:0.81,realTotal:0.49,deviasi:-0.32},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.II.6.4.5',name:'Pekerjaan marka',vol:542.00,unit:'m\'',bobot:0.59,planTotal:0.59,realTotal:0.46,deviasi:-0.13},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.III',name:'Pekerjaan Bangunan Pendukung',vol:'',unit:'',bobot:4.03,planTotal:4.03,realTotal:3.59,deviasi:-0.44,parent:true},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.III.1',name:'Pembuatan pos jaga termasuk pekerjaan tanah, struktur, pasangan, penggantung, atap dll sesuai spesifikasi teknis',vol:1.00,unit:'Ls',bobot:0.49,planTotal:0.49,realTotal:0.20,deviasi:-0.29},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.III.2',name:'Pekerjaan Sculpture',vol:1.00,unit:'Ls',bobot:0.24,planTotal:0.24,realTotal:0.10,deviasi:-0.15},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.IV',name:'Pekerjaan Pendukung Area Parkir',vol:'',unit:'',bobot:0.15,planTotal:0.15,realTotal:0,deviasi:-0.15},
+  {area:'VOLI',epc:'PROCUREMENT',code:'C.b.V',name:'Pekerjaan Listrik',vol:'',unit:'',bobot:3.94,planTotal:3.94,realTotal:0,deviasi:-3.94},
+
+  /* D. CONSTRUCTION */
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D',name:'CONSTRUCTION',vol:'',unit:'',bobot:25.00,planTotal:24.88,realTotal:17.09,deviasi:-7.80,parent:true},
+  /* D.a Pembangunan Lapangan Voli */
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a',name:'Pembangunan Lapangan Voli',vol:'',unit:'',bobot:18.25,planTotal:18.13,realTotal:14.24,deviasi:-3.90,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.I',name:'Pekerjaan Bongkaran',vol:'',unit:'',bobot:0.16,planTotal:0.16,realTotal:0.15,deviasi:-0.01},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.II',name:'Pekerjaan Tanah',vol:'',unit:'',bobot:2.07,planTotal:2.07,realTotal:2.07,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.III',name:'Pekerjaan Beton',vol:'',unit:'',bobot:2.58,planTotal:2.58,realTotal:2.22,deviasi:-0.36},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.IV',name:'Pekerjaan Lapangan voli',vol:'',unit:'',bobot:1.42,planTotal:1.42,realTotal:0,deviasi:-1.42,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.IV.1.1',name:'Lapisan Permukaan (Surface Layer) Silicone Polyurethane',vol:700.00,unit:'m2',bobot:0.93,planTotal:0.93,realTotal:0,deviasi:-0.93},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.IV.1.2',name:'Vinyl Portable Lapangan Volleyball termasuk garis lapangan',vol:162.00,unit:'m2',bobot:0.07,planTotal:0.07,realTotal:0,deviasi:-0.07},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.IV.2',name:'Pagar Lapangan voli',vol:311.84,unit:'m2',bobot:0.14,planTotal:0.14,realTotal:0,deviasi:-0.14},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.IV.3',name:'Tiang net termasuk Kursi wasit',vol:1.00,unit:'Unit',bobot:0.00,planTotal:0.00,realTotal:0,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.IV.4',name:'Kursi pemain voli',vol:32.00,unit:'Unit',bobot:0.03,planTotal:0.03,realTotal:0,deviasi:-0.03},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.IV.5',name:'Kursi tribun',vol:228.00,unit:'Unit',bobot:0.24,planTotal:0.24,realTotal:0,deviasi:-0.24},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V',name:'Pekerjaan Pasangan',vol:'',unit:'',bobot:2.20,planTotal:2.08,realTotal:0.94,deviasi:-1.15,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.2',name:'Plasteran camp. 1:4',vol:915.99,unit:'m2',bobot:0.44,planTotal:0.44,realTotal:0.35,deviasi:-0.09},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.3',name:'Plasteran camp. 1:2',vol:177.24,unit:'m2',bobot:0.08,planTotal:0.08,realTotal:0.07,deviasi:-0.02},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.4',name:'Pekerjaan acian',vol:1093.23,unit:'m2',bobot:0.35,planTotal:0.35,realTotal:0.28,deviasi:-0.07},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.5',name:'Pasangan batu (pondasi pagar area)',vol:7.88,unit:'m3',bobot:0.02,planTotal:0.02,realTotal:0.01,deviasi:-0.01},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.6',name:'Plafon PVC termasuk rangka (Detail by vendor)',vol:134.46,unit:'m2',bobot:0.09,planTotal:0.09,realTotal:0,deviasi:-0.09},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.7',name:'Grating saluran galvanize 30 mm thk',vol:70.84,unit:'m2',bobot:0.04,planTotal:0,realTotal:0.01,deviasi:0.01},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.8.1',name:'Cubicle Toilet pria',vol:5.00,unit:'unit',bobot:0.02,planTotal:0.02,realTotal:0,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.8.2',name:'Cubicle Toilet wanita',vol:4.00,unit:'unit',bobot:0.02,planTotal:0.02,realTotal:0,deviasi:-0.02},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.9',name:'Pasang panel ACP PVDF glossy, sealent, rangka hollow & aksesoris',vol:625.00,unit:'m2',bobot:0.87,planTotal:0.87,realTotal:0,deviasi:-0.87},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.V.10',name:'Pekerjaan wall treatment di area lobby',vol:47.00,unit:'m2',bobot:0.06,planTotal:0,realTotal:0,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VI',name:'Pekerjaan Lantai dan Dinding',vol:'',unit:'',bobot:0.20,planTotal:0.20,realTotal:0,deviasi:-0.20,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VI.1',name:'Pekerjaan Pasang Lantai granite (tipe tekstur halus)',vol:88.46,unit:'m2',bobot:0.06,planTotal:0.06,realTotal:0,deviasi:-0.06},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VI.2',name:'Pekerjaan Pasang Lantai granite (tipe tekstur kasar)',vol:43.60,unit:'m2',bobot:0.03,planTotal:0.03,realTotal:0,deviasi:-0.03},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VI.3',name:'Pekerjaan Pasang Dinding granite (tipe tekstur halus)',vol:155.71,unit:'m2',bobot:0.11,planTotal:0.11,realTotal:0,deviasi:-0.11},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VII',name:'Pekerjaan Alat Penggantung',vol:'',unit:'',bobot:0.05,planTotal:0.05,realTotal:0,deviasi:-0.05,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VII.1',name:'Pasang partisi & pintu frameless ruang penunjang, pintu double partisi kaca',vol:1.00,unit:'unit',bobot:0.01,planTotal:0.01,realTotal:0,deviasi:-0.01},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VII.2',name:'Pasang pintu ke lapangan olahraga, pintu double hidden door',vol:1.00,unit:'unit',bobot:0.00,planTotal:0.00,realTotal:0,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VII.3',name:'Pasang partisi & pintu frameless pintu utama loby, pintu double partisi kaca',vol:1.00,unit:'unit',bobot:0.02,planTotal:0.02,realTotal:0,deviasi:-0.02},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VII.4',name:'Pasang pintu toilet, pintu single hidden door material plywood fin. hpl rangka kayu',vol:2.00,unit:'unit',bobot:0.01,planTotal:0.01,realTotal:0,deviasi:-0.01},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.VIII',name:'Pekerjaan Besi/Baja',vol:'',unit:'',bobot:5.02,planTotal:5.02,realTotal:5.02,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.IX',name:'Pekerjaan Atap Tribun',vol:'',unit:'',bobot:0.88,planTotal:0.88,realTotal:0.88,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.X',name:'Pengadaan Peralatan Pendukung Lapangan',vol:'',unit:'',bobot:0.07,planTotal:0.07,realTotal:0,deviasi:-0.07},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.XI',name:'Pekerjaan Pengecatan',vol:'',unit:'',bobot:2.94,planTotal:2.94,realTotal:2.60,deviasi:-0.34,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.XI.1.1',name:'Cat alkali sealer (sisi dalam) merek Dulux/Jotun setara',vol:385.09,unit:'m2',bobot:0.04,planTotal:0.04,realTotal:0,deviasi:-0.04},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.XI.1.2',name:'Cat Emulsion merk Dulux setara',vol:385.09,unit:'m2',bobot:0.04,planTotal:0.04,realTotal:0,deviasi:-0.04},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.XI.2.1',name:'Cat alkali sealer (sisi luar) merek Dulux/Jotun setara',vol:599.02,unit:'m2',bobot:0.06,planTotal:0.06,realTotal:0,deviasi:-0.06},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.XI.2.2',name:'Cat dinding luar weather shield',vol:599.02,unit:'m2',bobot:0.06,planTotal:0.06,realTotal:0,deviasi:-0.06},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.XI.3.1',name:'Pengecatan menggunakan Jotafloor SF Primer setara',vol:284.63,unit:'m2',bobot:0.07,planTotal:0.07,realTotal:0,deviasi:-0.07},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.XI.3.2',name:'Jotafloor TC E RAL 5090 Grey Frost setara',vol:284.63,unit:'m2',bobot:0.07,planTotal:0.07,realTotal:0,deviasi:-0.07},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.XII',name:'Pekerjaan Sanitasi dan Sanitair',vol:'',unit:'',bobot:0.09,planTotal:0.09,realTotal:0.05,deviasi:-0.04},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.a.XIII',name:'Pekerjaan Listrik',vol:'',unit:'',bobot:0.57,planTotal:0.57,realTotal:0.30,deviasi:-0.27},
+  /* D.b Pekerjaan Jalan Akses dan Modifikasi Parkiran DW */
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b',name:'Pekerjaan Jalan Akses dan Modifikasi Parkiran DW',vol:'',unit:'',bobot:6.75,planTotal:6.75,realTotal:2.86,deviasi:-3.90,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.I',name:'Pekerjaan Bongkaran',vol:'',unit:'',bobot:0.46,planTotal:0.46,realTotal:0.35,deviasi:-0.11,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.I.3',name:'Pembongkaran kanstin eksisting',vol:297.00,unit:'m\'',bobot:0.11,planTotal:0.11,realTotal:0,deviasi:-0.11},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.I.5',name:'Buang sisa bobokan',vol:1.00,unit:'Ls',bobot:0.01,planTotal:0.01,realTotal:0.01,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.II',name:'Pekerjaan Tanah',vol:'',unit:'',bobot:0.92,planTotal:0.92,realTotal:0.86,deviasi:-0.05},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III',name:'Pekerjaan Perkerasan Jalan dan Pendukungnya',vol:'',unit:'',bobot:3.89,planTotal:3.89,realTotal:1.15,deviasi:-2.74,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.1.1',name:'Cor beton (Jalan beton baru)',vol:62.76,unit:'m³',bobot:0.11,planTotal:0.11,realTotal:0.10,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.1.2',name:'Besi tul. beton (jalan beton)',vol:6276.01,unit:'kg',bobot:0.16,planTotal:0.16,realTotal:0.15,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.1.3',name:'Begisting (jalan beton)',vol:370.00,unit:'m²',bobot:0.34,planTotal:0.34,realTotal:0.33,deviasi:-0.01},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.1.4',name:'Construction joint (CJ) termasuk chemical bounding',vol:78.00,unit:'m\'',bobot:0.02,planTotal:0.02,realTotal:0.02,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.2.1',name:'Pembersihan permukaan jalan dengan air compressor',vol:4942.09,unit:'m²',bobot:0.17,planTotal:0.17,realTotal:0,deviasi:-0.17},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.2.2',name:'Lapis primecoat 1.4 lt/m² & Lapisan jalan aspal hotmix / AC WC tebal 4 cm',vol:4942.09,unit:'m²',bobot:1.78,planTotal:1.78,realTotal:0,deviasi:-1.78},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.3.1',name:'Cor Beton (Perbaikan Jalan beton)',vol:3.75,unit:'m³',bobot:0.01,planTotal:0.01,realTotal:0,deviasi:-0.01},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.1.1',name:'Cor beton (saluran jalan)',vol:27.00,unit:'m³',bobot:0.05,planTotal:0.05,realTotal:0,deviasi:-0.05},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.1.2',name:'Besi tul. beton (saluran jalan)',vol:2700.00,unit:'kg',bobot:0.07,planTotal:0.07,realTotal:0.04,deviasi:-0.03},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.1.3',name:'Begisting (saluran jalan)',vol:466.48,unit:'m²',bobot:0.43,planTotal:0.43,realTotal:0.26,deviasi:-0.17},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.2.1',name:'Cor beton (saluran jalan+penutup)',vol:6.79,unit:'m³',bobot:0.01,planTotal:0.01,realTotal:0.01,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.2.2',name:'Besi tul. beton (saluran jalan+penutup)',vol:679.42,unit:'kg',bobot:0.02,planTotal:0.02,realTotal:0.01,deviasi:-0.01},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.2.3',name:'Begisting (saluran jalan+penutup)',vol:104.98,unit:'m²',bobot:0.10,planTotal:0.10,realTotal:0.07,deviasi:-0.03},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.2.4',name:'Penutup saluran tipe gutter',vol:18.53,unit:'m²',bobot:0.01,planTotal:0.01,realTotal:0.01,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.3.1',name:'Pipa HDPE termasuk fitting',vol:250.80,unit:'m\'',bobot:0.04,planTotal:0.04,realTotal:0,deviasi:-0.04},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.4.1',name:'Cor beton (manhole jalan)',vol:3.31,unit:'m³',bobot:0.01,planTotal:0.01,realTotal:0,deviasi:-0.01},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.4.2',name:'Besi tul. beton (manhole jalan)',vol:330.79,unit:'kg',bobot:0.01,planTotal:0.01,realTotal:0,deviasi:0.00},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.4.4.3',name:'Begisting (manhole jalan)',vol:36.99,unit:'m²',bobot:0.03,planTotal:0.03,realTotal:0.02,deviasi:-0.02},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.5',name:'Pekerjaan kanstin',vol:960.00,unit:'m\'',bobot:0.40,planTotal:0.40,realTotal:0.10,deviasi:-0.30},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.III.6',name:'Pekerjaan marka',vol:542.00,unit:'m\'',bobot:0.16,planTotal:0.16,realTotal:0.04,deviasi:-0.12},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.IV',name:'Pekerjaan Bangunan Pendukung',vol:'',unit:'',bobot:0.56,planTotal:0.56,realTotal:0.34,deviasi:-0.22,parent:true},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.IV.1',name:'Pembuatan pos jaga termasuk pekerjaan tanah, struktur, pasangan, penggantung, atap dll',vol:1.00,unit:'Ls',bobot:0.21,planTotal:0.21,realTotal:0.13,deviasi:-0.08},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.IV.2',name:'Pekerjaan Sculpture',vol:1.00,unit:'Ls',bobot:0.10,planTotal:0.10,realTotal:0.06,deviasi:-0.04},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.IV.3',name:'Pekerjaan atap membrane',vol:200.00,unit:'m²',bobot:0.25,planTotal:0.25,realTotal:0.15,deviasi:-0.10},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.V',name:'Pekerjaan Pendukung Area Parkir',vol:'',unit:'',bobot:0.02,planTotal:0.02,realTotal:0,deviasi:-0.02},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.VI',name:'Pekerjaan Listrik',vol:'',unit:'',bobot:0.86,planTotal:0.86,realTotal:0.12,deviasi:-0.74},
+  {area:'VOLI',epc:'CONSTRUCTION',code:'D.b.VII',name:'Pekerjaan Lain',vol:'',unit:'',bobot:0.04,planTotal:0.04,realTotal:0.04,deviasi:-0.01}
+];
+
+/* Summary per area (sumber: PDF Weekly Report Minggu 42, baris TOTAL S/D MINGGU KE-42) */
+let AREA_SUMMARY = {
+  TENIS:  { plan: 100.00, real: 77.44, dev: -22.56, label: 'Area Tenis',  total: 100.00 },
+  BASKET: { plan: 100.00, real: 89.56, dev: -10.44, label: 'Area Basket', total: 100.00 },
+  VOLI:   { plan:  99.15, real: 68.20, dev: -30.96, label: 'Area Voli',   total: 100.00 }
+};
+
+let PROJECT_TOTAL = { plan: 99.72, real: 78.40, dev: -8.81 };
+
+/* ═══════════════════════════════════════════════════════════
+   STATE
+   ═══════════════════════════════════════════════════════════ */
+const LS_KEY = 'pop_sarana_olahraga_v1';
+let items = [];          // working data
+let logos = { pkt:null, mpj:null };
+let editIdx = -1;        // index of item being edited
+let areaSumCtx = null;   // which area's summary is being edited
+let logoTarget = null;   // 'pkt' or 'mpj'
+
+function gid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6);}
+
+/* ═══════════════════════════════════════════════════════════
+   PERSISTENCE
+   ═══════════════════════════════════════════════════════════ */
+function saveAll(){
+  try{
+    localStorage.setItem(LS_KEY, JSON.stringify({
+      items, AREA_SUMMARY, PROJECT_TOTAL, logos
+    }));
+  }catch(e){
+    toast('Penyimpanan lokal penuh. Pertimbangkan untuk export JSON.');
+  }
+}
+
+function loadAll(){
+  try{
+    const raw = localStorage.getItem(LS_KEY);
+    if(raw){
+      const d = JSON.parse(raw);
+      if(d.items && Array.isArray(d.items)) items = d.items;
+      if(d.AREA_SUMMARY) AREA_SUMMARY = d.AREA_SUMMARY;
+      if(d.PROJECT_TOTAL) PROJECT_TOTAL = d.PROJECT_TOTAL;
+      if(d.logos) logos = d.logos;
+      return true;
+    }
+  }catch(e){}
+  return false;
+}
+
+function initData(){
+  items = SEED_DATA.map((d,i)=>({
+    id: gid(),
+    seq: i+1,
+    area: d.area,
+    epc: d.epc,
+    code: d.code,
+    name: d.name,
+    vol: d.vol,
+    unit: d.unit,
+    bobot: d.bobot,
+    planTotal: d.planTotal,
+    realTotal: d.realTotal,
+    deviasi: d.deviasi,
+    parent: d.parent || false,
+    statusManual: '',
+    ket: '',
+    planStart: '',
+    planFinish: '',
+    actStart: '',
+    actFinish: '',
+    progress: null
+  }));
+}
+
+function resetData(){
+  if(!confirm('Reset semua data ke kondisi awal dari PDF?\n\nSemua perubahan, tanggal Gantt, dan status manual akan terhapus.')) return;
+  localStorage.removeItem(LS_KEY);
+  initData();
+  AREA_SUMMARY = {
+    TENIS:  { plan: 100.00, real: 77.44, dev: -22.56, label: 'Area Tenis',  total: 100.00 },
+    BASKET: { plan: 100.00, real: 89.56, dev: -10.44, label: 'Area Basket', total: 100.00 },
+    VOLI:   { plan:  99.15, real: 68.20, dev: -30.96, label: 'Area Voli',   total: 100.00 }
+  };
+  PROJECT_TOTAL = { plan: 99.72, real: 78.40, dev: -8.81 };
+  saveAll(); renderAll();
+  toast('Data berhasil di-reset ke kondisi awal PDF.');
+}
+
+/* ═══════════════════════════════════════════════════════════
+   UTILITIES
+   ═══════════════════════════════════════════════════════════ */
+function fmtNum(n,dec){if(n===''||n===null||isNaN(n))return '—';return Number(n).toFixed(dec===undefined?2:dec);}
+function fmtPct(n){if(n===''||n===null||isNaN(n))return '—';return Number(n).toFixed(2)+'%';}
+function num(v){const n=parseFloat(v);return isNaN(n)?0:n;}
+
+function areaChip(a){
+  const map={TENIS:['ch-tns','TENIS'],BASKET:['ch-bsk','BASKET'],VOLI:['ch-vol','VOLI']};
+  const [c,l]=map[a]||['',''];
+  return `<span class="chip ${c}">${l}</span>`;
+}
+function epcTag(e){
+  const map={
+    PERSIAPAN:['epcg-prs','Persiapan'],
+    ENGINEERING:['epcg-eng','Engineering'],
+    PROCUREMENT:['epcg-prc','Procurement'],
+    CONSTRUCTION:['epcg-con','Construction']
+  };
+  const [c,l]=map[e]||['','—'];
+  return `<span class="epcg ${c}">${l}</span>`;
+}
+
+/* Determine auto status from real vs plan */
+function autoStatus(it){
+  const plan = num(it.planTotal);
+  const real = num(it.realTotal);
+  const bobot = num(it.bobot);
+  if(plan===0 && real===0) return 'NA';
+  if(bobot>0 && Math.abs(real - bobot) < 0.001 && real>0) return 'DONE';
+  if(plan>0 && real===0) return 'PLAN';
+  if(real > 0 && real < plan){
+    const pctDone = plan>0 ? (real/plan)*100 : 0;
+    if(pctDone < 40) return 'CRIT';
+    if(pctDone < 80) return 'HOLD';
+    return 'PROG';
+  }
+  if(real >= plan && real > 0){
+    if(bobot>0 && real >= bobot*0.99) return 'DONE';
+    return 'PROG';
+  }
+  return 'NA';
+}
+
+function getStatus(it){return it.statusManual || autoStatus(it);}
+
+function statusLabel(s){
+  return {
+    NA:'Belum Ditentukan',
+    PLAN:'Direncanakan',
+    PROG:'Sedang Berjalan',
+    DONE:'Selesai',
+    HOLD:'Tertunda / Hold',
+    CRIT:'Kritis'
+  }[s] || s;
+}
+function statusCls(s){return 's-'+ ({NA:'na',PLAN:'pl',PROG:'pr',DONE:'dn',HOLD:'hd',CRIT:'cr'}[s] || 'na');}
+
+/* Hierarchy level from code, for indent in name column */
+function codeLevel(code){
+  if(!code) return 0;
+  if(/^[A-Z]$/.test(code)) return 1;       // A, B, C, D
+  return code.split('.').length;            // C.III = 2, C.III.1 = 3
+}
+
+/* Toast notification */
+function toast(msg,ms=2500){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('on');
+  clearTimeout(t._to);t._to=setTimeout(()=>t.classList.remove('on'),ms);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   TABS
+   ═══════════════════════════════════════════════════════════ */
+function switchTab(t){
+  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('act',b.dataset.tab===t));
+  document.querySelectorAll('.sect').forEach(s=>s.classList.toggle('act',s.id==='sect-'+t));
+  if(t==='actionplan') renderGantt();
+}
+
+/* ═══════════════════════════════════════════════════════════
+   SUMMARY CARDS
+   ═══════════════════════════════════════════════════════════ */
+function renderSummary(){
+  const grid = document.getElementById('sumGrid');
+  const areas = ['TENIS','BASKET','VOLI'];
+  let html = '';
+
+  areas.forEach(a=>{
+    const s = AREA_SUMMARY[a];
+    const cls = a.toLowerCase().slice(0,3);
+    const devCls = s.dev > 0 ? 'grn' : s.dev < 0 ? 'red' : '';
+    const pctReal = s.total > 0 ? Math.min(100, (s.real/s.total)*100) : 0;
+    const pctPlan = s.total > 0 ? Math.min(100, (s.plan/s.total)*100) : 0;
+    html += `
+      <div class="sc ${cls==='ten'?'tns':cls==='bas'?'bsk':'vol'}" onclick="openAreaSum('${a}')" style="cursor:pointer" title="Klik untuk edit ringkasan ${s.label}">
+        <div class="sc-hdr">
+          <div class="sc-area">${s.label}</div>
+          <span class="sc-tag ${cls==='ten'?'tns':cls==='bas'?'bsk':'vol'}">${a}</span>
+        </div>
+        <div class="sc-tit">${s.label.toUpperCase()}</div>
+        <div class="sc-vals">
+          <div class="sc-vi">
+            <div class="sc-vl">Plan</div>
+            <div class="sc-vv blu">${s.plan.toFixed(2)}<small style="font-size:11px;color:#7d8c9c;">%</small></div>
+          </div>
+          <div class="sc-vi">
+            <div class="sc-vl">Realisasi</div>
+            <div class="sc-vv grn">${s.real.toFixed(2)}<small style="font-size:11px;color:#7d8c9c;">%</small></div>
+          </div>
+          <div class="sc-vi">
+            <div class="sc-vl">Deviasi</div>
+            <div class="sc-vv ${devCls}">${s.dev>=0?'+':''}${s.dev.toFixed(2)}<small style="font-size:11px;color:#7d8c9c;">%</small></div>
+          </div>
+        </div>
+        <div class="sc-bar">
+          <div class="sc-bar-fill" style="width:${pctReal}%;"></div>
+          <div class="sc-bar-plan" style="left:${pctPlan}%;"></div>
+        </div>
+      </div>
+    `;
+  });
+
+  // Total project card
+  const t = PROJECT_TOTAL;
+  const tDevCls = t.dev > 0 ? 'grn' : t.dev < 0 ? 'red' : '';
+  const tPctReal = Math.min(100, t.real);
+  const tPctPlan = Math.min(100, t.plan);
+  html += `
+    <div class="sc tot" onclick="openOverall()" style="cursor:pointer" title="Klik untuk edit total proyek">
+      <div class="sc-hdr">
+        <div class="sc-area">Total Proyek</div>
+        <span class="sc-tag tot">TOTAL</span>
+      </div>
+      <div class="sc-tit">SARANA OLAHRAGA</div>
+      <div class="sc-vals">
+        <div class="sc-vi">
+          <div class="sc-vl">Plan</div>
+          <div class="sc-vv blu">${t.plan.toFixed(2)}<small style="font-size:11px;color:#7d8c9c;">%</small></div>
+        </div>
+        <div class="sc-vi">
+          <div class="sc-vl">Realisasi</div>
+          <div class="sc-vv grn">${t.real.toFixed(2)}<small style="font-size:11px;color:#7d8c9c;">%</small></div>
+        </div>
+        <div class="sc-vi">
+          <div class="sc-vl">Deviasi</div>
+          <div class="sc-vv ${tDevCls}">${t.dev>=0?'+':''}${t.dev.toFixed(2)}<small style="font-size:11px;color:#7d8c9c;">%</small></div>
+        </div>
+      </div>
+      <div class="sc-bar">
+        <div class="sc-bar-fill" style="width:${tPctReal}%;"></div>
+        <div class="sc-bar-plan" style="left:${tPctPlan}%;"></div>
+      </div>
+    </div>
+  `;
+
+  grid.innerHTML = html;
+
+  // Update top badges
+  document.getElementById('bdg-plan').innerHTML = t.plan.toFixed(2)+'<em>%</em>';
+  document.getElementById('bdg-real').innerHTML = t.real.toFixed(2)+'<em>%</em>';
+  document.getElementById('bdg-dev').innerHTML = (t.dev>=0?'+':'')+t.dev.toFixed(2)+'<em>%</em>';
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PROGRESS TABLE
+   ═══════════════════════════════════════════════════════════ */
+function renderTable(){
+  const fArea = document.getElementById('fArea').value;
+  const fEpc = document.getElementById('fEpc').value;
+  const fStatus = document.getElementById('fStatus').value;
+  const fSearch = (document.getElementById('fSearch').value || '').toLowerCase().trim();
+
+  let filtered = items.filter(it=>{
+    if(fArea && it.area !== fArea) return false;
+    if(fEpc && it.epc !== fEpc) return false;
+    if(fStatus && getStatus(it) !== fStatus) return false;
+    if(fSearch){
+      const hay = (it.code+' '+it.name).toLowerCase();
+      if(!hay.includes(fSearch)) return false;
+    }
+    return true;
+  });
+
+  // Group by area for visual area-separator rows when "all areas" selected
+  const tbody = document.getElementById('ptblBody');
+  let html = '';
+  let currentArea = null;
+  let rowNo = 0;
+
+  filtered.forEach((it, idx)=>{
+    // Area separator (only when not filtering to single area)
+    if(!fArea && it.area !== currentArea){
+      currentArea = it.area;
+      const lbl = {TENIS:'Area Tenis',BASKET:'Area Basket',VOLI:'Area Voli'}[it.area] || it.area;
+      const sum = AREA_SUMMARY[it.area];
+      html += `<tr class="lvl-area">
+        <td colspan="14">
+          ${lbl} &nbsp;·&nbsp; Plan ${sum.plan.toFixed(2)}% &nbsp;·&nbsp; Realisasi ${sum.real.toFixed(2)}% &nbsp;·&nbsp; Deviasi ${sum.dev>=0?'+':''}${sum.dev.toFixed(2)}%
+        </td>
+      </tr>`;
+    }
+
+    rowNo++;
+    const lvl = codeLevel(it.code);
+    const rowCls = lvl===1 ? 'lvl-top' : (it.parent ? 'lvl-parent' : '');
+    const indent = lvl > 1 ? (lvl-1)*12 : 0;
+    const plan = num(it.planTotal);
+    const real = num(it.realTotal);
+    const bobot = num(it.bobot);
+    const dev = num(it.deviasi);
+    const refMax = Math.max(bobot, plan) || 100;
+    const realPct = refMax > 0 ? Math.min(100, (real/refMax)*100) : 0;
+    const planPct = refMax > 0 ? Math.min(100, (plan/refMax)*100) : 0;
+    let fillCls = 'partial';
+    if(bobot>0 && real >= bobot*0.99) fillCls='full';
+    else if(real===0) fillCls='zero';
+    else if(real>=plan && plan>0) fillCls='full';
+
+    const realCls = real===0 ? 'zero' : (bobot>0 && real >= bobot*0.99 ? 'pos' : 'part');
+    const devCls = dev>0 ? 'pos' : dev<0 ? 'neg' : 'zero';
+
+    const stat = getStatus(it);
+    const stCls = statusCls(stat);
+
+    const itemIdx = items.indexOf(it);
+
+    html += `<tr class="${rowCls}" data-idx="${itemIdx}">
+      <td class="c-no">${rowNo}</td>
+      <td class="c-code">${it.code || '—'}</td>
+      <td class="c-area">${areaChip(it.area)}</td>
+      <td class="c-epc">${epcTag(it.epc)}</td>
+      <td class="c-name" style="padding-left:${9+indent}px;">${it.name}${it.ket?`<br><span style="font-size:9.5px;color:#7d8c9c;font-style:italic;">Cat: ${it.ket}</span>`:''}</td>
+      <td class="c-vol">${it.vol===''||it.vol===null?'—':fmtNum(it.vol,2)}</td>
+      <td class="c-unit">${it.unit || '—'}</td>
+      <td class="c-bobot">${fmtNum(bobot,2)}%</td>
+      <td class="c-plan">${fmtNum(plan,2)}%</td>
+      <td class="c-real ${realCls}">${fmtNum(real,2)}%</td>
+      <td class="c-dev ${devCls}">${dev>=0?'+':''}${fmtNum(dev,2)}%</td>
+      <td class="c-pbar">
+        <div class="mpb">
+          <div class="mpb-fill ${fillCls}" style="width:${realPct}%;"></div>
+          <div class="mpb-plan" style="left:${planPct}%;"></div>
+        </div>
+        <div class="mpb-lbl"><span>${fmtNum(real,2)}%</span><span style="opacity:.6;">/ ${fmtNum(bobot,2)}%</span></div>
+      </td>
+      <td class="c-status">
+        <select class="stsel ${stCls}" onchange="setStatus(${itemIdx}, this.value)">
+          <option value="" ${!it.statusManual?'selected':''}>Auto: ${statusLabel(autoStatus(it))}</option>
+          <option value="NA" ${it.statusManual==='NA'?'selected':''}>Belum Ditentukan</option>
+          <option value="PLAN" ${it.statusManual==='PLAN'?'selected':''}>Direncanakan</option>
+          <option value="PROG" ${it.statusManual==='PROG'?'selected':''}>Sedang Berjalan</option>
+          <option value="DONE" ${it.statusManual==='DONE'?'selected':''}>Selesai</option>
+          <option value="HOLD" ${it.statusManual==='HOLD'?'selected':''}>Tertunda / Hold</option>
+          <option value="CRIT" ${it.statusManual==='CRIT'?'selected':''}>Kritis</option>
+        </select>
+      </td>
+      <td class="c-act">
+        <div class="row-act">
+          <button class="iab ed" title="Edit" onclick="openItemModal(${itemIdx})">Edit</button>
+          <button class="iab dl" title="Hapus" onclick="deleteItemDirect(${itemIdx})">×</button>
+        </div>
+      </td>
+    </tr>`;
+  });
+
+  tbody.innerHTML = html || `<tr><td colspan="14" style="padding:30px;text-align:center;color:#7d8c9c;font-style:italic;">Tidak ada item yang cocok dengan filter.</td></tr>`;
+  document.getElementById('tblCount').textContent = filtered.length;
+  document.getElementById('tblTotal').textContent = items.length;
+}
+
+function setStatus(idx, val){
+  if(!items[idx]) return;
+  items[idx].statusManual = val;
+  saveAll();
+  renderTable();
+}
+
+function deleteItemDirect(idx){
+  if(!items[idx]) return;
+  if(!confirm(`Hapus item:\n\n${items[idx].code} — ${items[idx].name}\n\nTindakan tidak dapat dibatalkan.`)) return;
+  items.splice(idx,1);
+  saveAll();renderTable();
+  toast('Item dihapus.');
+}
+
+
+/* ═══════════════════════════════════════════════════════════
+   ITEM MODAL (CRUD)
+   ═══════════════════════════════════════════════════════════ */
+function openItemModal(idx){
+  editIdx = (idx===undefined || idx<0) ? -1 : idx;
+  const it = editIdx>=0 ? items[editIdx] : {
+    area:'TENIS', epc:'PROCUREMENT', code:'', name:'', vol:'', unit:'',
+    bobot:0, planTotal:0, realTotal:0, deviasi:0,
+    parent:false, statusManual:'', ket:''
+  };
+  document.getElementById('mItemT').textContent = editIdx>=0 ? 'Edit Item Pekerjaan' : 'Tambah Item Pekerjaan';
+  document.getElementById('mi-area').value = it.area;
+  document.getElementById('mi-epc').value = it.epc;
+  document.getElementById('mi-code').value = it.code || '';
+  document.getElementById('mi-parent').value = it.parent ? 'true' : '';
+  document.getElementById('mi-name').value = it.name || '';
+  document.getElementById('mi-vol').value = it.vol===''||it.vol===null ? '' : it.vol;
+  document.getElementById('mi-unit').value = it.unit || '';
+  document.getElementById('mi-bobot').value = it.bobot;
+  document.getElementById('mi-plan').value = it.planTotal;
+  document.getElementById('mi-real').value = it.realTotal;
+  document.getElementById('mi-dev').value = it.deviasi;
+  document.getElementById('mi-status').value = it.statusManual || '';
+  document.getElementById('mi-ket').value = it.ket || '';
+  document.getElementById('mIDelBtn').style.display = editIdx>=0 ? 'inline-block' : 'none';
+  // wire auto deviasi calc
+  const recalc = ()=>{
+    const p = num(document.getElementById('mi-plan').value);
+    const r = num(document.getElementById('mi-real').value);
+    document.getElementById('mi-dev').value = (r - p).toFixed(2);
+  };
+  document.getElementById('mi-plan').oninput = recalc;
+  document.getElementById('mi-real').oninput = recalc;
+  document.getElementById('mItem').classList.add('on');
+}
+
+function saveItem(){
+  const data = {
+    area: document.getElementById('mi-area').value,
+    epc: document.getElementById('mi-epc').value,
+    code: document.getElementById('mi-code').value.trim(),
+    name: document.getElementById('mi-name').value.trim(),
+    vol: document.getElementById('mi-vol').value.trim(),
+    unit: document.getElementById('mi-unit').value.trim(),
+    bobot: num(document.getElementById('mi-bobot').value),
+    planTotal: num(document.getElementById('mi-plan').value),
+    realTotal: num(document.getElementById('mi-real').value),
+    parent: document.getElementById('mi-parent').value === 'true',
+    statusManual: document.getElementById('mi-status').value,
+    ket: document.getElementById('mi-ket').value.trim()
+  };
+  // parse vol back to number when possible
+  if(data.vol !== '' && !isNaN(parseFloat(data.vol))) data.vol = parseFloat(data.vol);
+  data.deviasi = parseFloat((data.realTotal - data.planTotal).toFixed(2));
+  if(!data.name){toast('Nama pekerjaan wajib diisi.');return;}
+
+  if(editIdx >= 0){
+    items[editIdx] = {...items[editIdx], ...data};
+  }else{
+    items.push({
+      id: gid(), seq: items.length+1,
+      ...data,
+      planStart:'', planFinish:'', actStart:'', actFinish:'', progress:null
+    });
+  }
+  saveAll();
+  closeM('mItem');
+  renderTable();
+  toast(editIdx>=0 ? 'Item diperbarui.' : 'Item baru ditambahkan.');
+}
+
+function deleteItem(){
+  if(editIdx<0) return;
+  if(!confirm(`Hapus item:\n\n${items[editIdx].code} — ${items[editIdx].name}\n\nTindakan tidak dapat dibatalkan.`)) return;
+  items.splice(editIdx,1);
+  saveAll();
+  closeM('mItem');
+  renderTable();
+  toast('Item dihapus.');
+}
+
+/* ═══════════════════════════════════════════════════════════
+   OVERALL / AREA SUM MODAL
+   ═══════════════════════════════════════════════════════════ */
+function openOverall(){
+  document.getElementById('mo-plan').value = PROJECT_TOTAL.plan;
+  document.getElementById('mo-real').value = PROJECT_TOTAL.real;
+  document.getElementById('mo-dev').value = PROJECT_TOTAL.dev;
+  const recalc = ()=>{
+    const p = num(document.getElementById('mo-plan').value);
+    const r = num(document.getElementById('mo-real').value);
+    document.getElementById('mo-dev').value = (r - p).toFixed(2);
+  };
+  document.getElementById('mo-plan').oninput = recalc;
+  document.getElementById('mo-real').oninput = recalc;
+  document.getElementById('mOverall').classList.add('on');
+}
+function saveOverall(){
+  PROJECT_TOTAL.plan = num(document.getElementById('mo-plan').value);
+  PROJECT_TOTAL.real = num(document.getElementById('mo-real').value);
+  PROJECT_TOTAL.dev = parseFloat((PROJECT_TOTAL.real - PROJECT_TOTAL.plan).toFixed(2));
+  saveAll();
+  closeM('mOverall');
+  renderSummary();
+  toast('Rekap total diperbarui.');
+}
+
+function openAreaSum(a){
+  areaSumCtx = a;
+  const s = AREA_SUMMARY[a];
+  document.getElementById('mAreaSumT').textContent = `Edit Ringkasan ${s.label}`;
+  document.getElementById('mas-plan').value = s.plan;
+  document.getElementById('mas-real').value = s.real;
+  document.getElementById('mas-dev').value = s.dev;
+  const recalc = ()=>{
+    const p = num(document.getElementById('mas-plan').value);
+    const r = num(document.getElementById('mas-real').value);
+    document.getElementById('mas-dev').value = (r - p).toFixed(2);
+  };
+  document.getElementById('mas-plan').oninput = recalc;
+  document.getElementById('mas-real').oninput = recalc;
+  document.getElementById('mAreaSum').classList.add('on');
+}
+function saveAreaSum(){
+  if(!areaSumCtx) return;
+  AREA_SUMMARY[areaSumCtx].plan = num(document.getElementById('mas-plan').value);
+  AREA_SUMMARY[areaSumCtx].real = num(document.getElementById('mas-real').value);
+  AREA_SUMMARY[areaSumCtx].dev = parseFloat((AREA_SUMMARY[areaSumCtx].real - AREA_SUMMARY[areaSumCtx].plan).toFixed(2));
+  saveAll();
+  closeM('mAreaSum');
+  renderSummary();
+  toast(`Ringkasan ${AREA_SUMMARY[areaSumCtx].label} diperbarui.`);
+  areaSumCtx = null;
+}
+
+function closeM(id){document.getElementById(id).classList.remove('on');}
+document.querySelectorAll('.mbg').forEach(bg=>bg.addEventListener('click',e=>{if(e.target===bg)bg.classList.remove('on');}));
+
+/* ═══════════════════════════════════════════════════════════
+   GANTT CHART
+   ═══════════════════════════════════════════════════════════ */
+const GANTT_START = '2026-05-01';
+const GANTT_END   = '2026-06-30';
+
+function parseISO(s){if(!s) return null;return new Date(s+'T00:00:00');}
+function diffDays(a,b){return Math.round((b - a) / 86400000);}
+function isoAdd(s, days){const d=parseISO(s);d.setDate(d.getDate()+days);return d.toISOString().slice(0,10);}
+function isoDay(d){return d.toISOString().slice(0,10);}
+
+function ganttDayCount(){
+  return diffDays(parseISO(GANTT_START), parseISO(GANTT_END)) + 1;
+}
+
+function renderGantt(){
+  const fArea = document.getElementById('gArea').value;
+  const fEpc = document.getElementById('gEpc').value;
+  const fSearch = (document.getElementById('gSearch').value || '').toLowerCase().trim();
+  const todayISO = document.getElementById('gToday').value || '2026-05-19';
+
+  let filtered = items.filter(it=>{
+    if(fArea && it.area !== fArea) return false;
+    if(fEpc && it.epc !== fEpc) return false;
+    if(fSearch){
+      const hay = (it.code+' '+it.name).toLowerCase();
+      if(!hay.includes(fSearch)) return false;
+    }
+    return true;
+  });
+
+  document.getElementById('gnCount').textContent = filtered.length;
+
+  const totalDays = ganttDayCount();
+  const startD = parseISO(GANTT_START);
+  const endD = parseISO(GANTT_END);
+  const todayD = parseISO(todayISO);
+  const todayOffset = (todayD && todayD>=startD && todayD<=endD) ? diffDays(startD, todayD) : -1;
+
+  // Build month/day header for timeline column
+  const months = []; // {label, dayCount}
+  let curMonth = -1, curMonthCount = 0;
+  const monthNames = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+  for(let i=0;i<totalDays;i++){
+    const d = new Date(startD); d.setDate(d.getDate()+i);
+    if(d.getMonth() !== curMonth){
+      if(curMonth >= 0) months.push({m:curMonth, y:d.getFullYear(), n:curMonthCount});
+      curMonth = d.getMonth();
+      curMonthCount = 0;
+    }
+    curMonthCount++;
+  }
+  // push last month
+  {
+    const lastD = new Date(endD);
+    months.push({m:lastD.getMonth(), y:lastD.getFullYear(), n:curMonthCount});
+  }
+
+  let monthHtml = '<div class="tl-months">';
+  months.forEach(mo=>{
+    monthHtml += `<div class="tl-month" style="flex:${mo.n};">${monthNames[mo.m]} ${mo.y}</div>`;
+  });
+  monthHtml += '</div>';
+
+  let dayHtml = '<div class="tl-days">';
+  for(let i=0;i<totalDays;i++){
+    const d = new Date(startD); d.setDate(d.getDate()+i);
+    const wkn = (d.getDay()===0 || d.getDay()===6);
+    const isToday = (i === todayOffset);
+    dayHtml += `<div class="tl-day ${wkn?'wkn':''} ${isToday?'today':''}">${d.getDate()}</div>`;
+  }
+  dayHtml += '</div>';
+
+  // Build grid
+  let html = `
+    <div class="gantt-grid" style="grid-template-columns:36px 78px 230px 62px 96px 96px 96px 96px 118px 64px 1fr;">
+      <div class="gh-no">No</div>
+      <div class="gh-code">Kode</div>
+      <div class="gh-name">Item Pekerjaan</div>
+      <div class="gh-area">Area</div>
+      <div class="gh-pst">Plan Start</div>
+      <div class="gh-pft">Plan Finish</div>
+      <div class="gh-ast">Aktual Start</div>
+      <div class="gh-aft">Aktual Finish</div>
+      <div class="gh-status">Status</div>
+      <div class="gh-prog">Prog %</div>
+      <div class="gh-tl">${monthHtml}${dayHtml}</div>
+  `;
+
+  let currentArea = null;
+  let rowNo = 0;
+
+  filtered.forEach(it=>{
+    if(!fArea && it.area !== currentArea){
+      currentArea = it.area;
+      const lbl = {TENIS:'Area Tenis',BASKET:'Area Basket',VOLI:'Area Voli'}[it.area] || it.area;
+      const sum = AREA_SUMMARY[it.area];
+      html += `<div class="gantt-row task-area">
+        <div style="grid-column: 1 / -1;">${lbl} &nbsp;·&nbsp; Plan ${sum.plan.toFixed(2)}% · Realisasi ${sum.real.toFixed(2)}% · Deviasi ${sum.dev>=0?'+':''}${sum.dev.toFixed(2)}%</div>
+      </div>`;
+    }
+    rowNo++;
+    const itemIdx = items.indexOf(it);
+
+    // Bar calculation
+    const ps = parseISO(it.planStart);
+    const pf = parseISO(it.planFinish);
+    const as = parseISO(it.actStart);
+    const af = parseISO(it.actFinish);
+
+    let planBar = '';
+    if(ps && pf && ps<=pf){
+      const psClamp = ps < startD ? startD : ps;
+      const pfClamp = pf > endD ? endD : pf;
+      if(psClamp <= endD && pfClamp >= startD){
+        const left = diffDays(startD, psClamp);
+        const width = diffDays(psClamp, pfClamp) + 1;
+        const leftPct = (left/totalDays)*100;
+        const widthPct = (width/totalDays)*100;
+        const planDays = diffDays(ps, pf) + 1;
+        planBar = `<div class="gbar gbar-plan" style="left:${leftPct}%;width:${widthPct}%;" title="Plan: ${it.planStart} → ${it.planFinish} (${planDays} hari)"><span>${planDays}h</span></div>`;
+      }
+    }
+
+    let actBar = '';
+    if(as){
+      const af2 = af || (todayD && todayD>=as ? todayD : as);
+      const asClamp = as < startD ? startD : as;
+      const afClamp = af2 > endD ? endD : af2;
+      if(asClamp <= endD && afClamp >= startD){
+        const left = diffDays(startD, asClamp);
+        const width = diffDays(asClamp, afClamp) + 1;
+        const leftPct = (left/totalDays)*100;
+        const widthPct = (width/totalDays)*100;
+
+        // Determine status color
+        let actCls = 'on';
+        if(af){
+          // finished
+          if(pf && af > pf) actCls = 'late';
+          else actCls = 'done';
+        }else{
+          // ongoing
+          if(pf && todayD && todayD > pf) actCls = 'crit';
+          else if(ps && todayD && todayD > ps && it.progress!=null && it.progress < 50) actCls = 'late';
+          else actCls = 'on';
+        }
+
+        const actDays = diffDays(as, af2) + 1;
+        const progLabel = it.progress!=null ? `${it.progress}%` : actDays + 'h';
+        actBar = `<div class="gbar gbar-act ${actCls}" style="left:${leftPct}%;width:${widthPct}%;" title="Aktual: ${it.actStart} → ${it.actFinish||'(berjalan)'} · ${actDays} hari"><span>${progLabel}</span></div>`;
+      }
+    }
+
+    // Timeline grid weekend stripes
+    let tlGrid = '<div class="gc-tl-grid">';
+    for(let i=0;i<totalDays;i++){
+      const d = new Date(startD); d.setDate(d.getDate()+i);
+      const wkn = (d.getDay()===0 || d.getDay()===6);
+      tlGrid += `<i class="${wkn?'wkn':''}"></i>`;
+    }
+    tlGrid += '</div>';
+
+    let todayLine = '';
+    if(todayOffset >= 0){
+      const todayPct = (todayOffset/totalDays)*100;
+      todayLine = `<div class="gc-tl-today" style="left:${todayPct}%;"></div>`;
+    }
+
+    const stat = getStatus(it);
+    const stCls = statusCls(stat);
+    const progVal = it.progress!=null ? it.progress : '';
+
+    const lvl = codeLevel(it.code);
+    const indent = lvl > 1 ? (lvl-1)*10 : 0;
+    const rowClass = it.parent ? 'gantt-row' : 'gantt-row';
+
+    html += `<div class="${rowClass}" data-idx="${itemIdx}">
+      <div class="gc-no" style="text-align:center;color:#7d8c9c;">${rowNo}</div>
+      <div class="gc-code">${it.code||'—'}</div>
+      <div class="gc-name" style="padding-left:${8+indent}px;${it.parent?'font-weight:800;color:var(--navy);':''}">${it.name}</div>
+      <div class="gc-area" style="text-align:center;">${areaChip(it.area)}</div>
+      <div class="gc-date"><input type="date" value="${it.planStart||''}" onchange="setGanttDate(${itemIdx},'planStart',this.value)" min="${GANTT_START}" max="${GANTT_END}"></div>
+      <div class="gc-date"><input type="date" value="${it.planFinish||''}" onchange="setGanttDate(${itemIdx},'planFinish',this.value)" min="${GANTT_START}" max="${GANTT_END}"></div>
+      <div class="gc-date"><input type="date" class="act-in" value="${it.actStart||''}" onchange="setGanttDate(${itemIdx},'actStart',this.value)" min="${GANTT_START}" max="${GANTT_END}"></div>
+      <div class="gc-date"><input type="date" class="act-in" value="${it.actFinish||''}" onchange="setGanttDate(${itemIdx},'actFinish',this.value)" min="${GANTT_START}" max="${GANTT_END}"></div>
+      <div class="gc-status">
+        <select class="stsel ${stCls}" onchange="setStatusFromGantt(${itemIdx}, this.value)">
+          <option value="" ${!it.statusManual?'selected':''}>Auto: ${statusLabel(autoStatus(it))}</option>
+          <option value="NA" ${it.statusManual==='NA'?'selected':''}>Belum Ditentukan</option>
+          <option value="PLAN" ${it.statusManual==='PLAN'?'selected':''}>Direncanakan</option>
+          <option value="PROG" ${it.statusManual==='PROG'?'selected':''}>Sedang Berjalan</option>
+          <option value="DONE" ${it.statusManual==='DONE'?'selected':''}>Selesai</option>
+          <option value="HOLD" ${it.statusManual==='HOLD'?'selected':''}>Tertunda / Hold</option>
+          <option value="CRIT" ${it.statusManual==='CRIT'?'selected':''}>Kritis</option>
+        </select>
+      </div>
+      <div class="gc-prog"><input type="number" min="0" max="100" step="1" value="${progVal}" placeholder="—" onchange="setProgress(${itemIdx}, this.value)"></div>
+      <div class="gc-tl" style="position:relative;">
+        ${tlGrid}
+        ${todayLine}
+        ${planBar}
+        ${actBar}
+      </div>
+    </div>`;
+  });
+
+  html += '</div>';
+
+  document.getElementById('ganttScroll').innerHTML = filtered.length ? html : `<div style="padding:40px;text-align:center;color:#7d8c9c;font-style:italic;">Tidak ada item yang cocok dengan filter.</div>`;
+}
+
+function setGanttDate(idx, field, val){
+  if(!items[idx]) return;
+  items[idx][field] = val;
+  saveAll();
+  renderGantt();
+}
+
+function setProgress(idx, val){
+  if(!items[idx]) return;
+  const n = val==='' ? null : Math.max(0, Math.min(100, parseFloat(val)));
+  items[idx].progress = isNaN(n) ? null : n;
+  saveAll();
+  renderGantt();
+}
+
+function setStatusFromGantt(idx, val){
+  if(!items[idx]) return;
+  items[idx].statusManual = val;
+  saveAll();
+  renderGantt();
+  renderTable();
+}
+
+function clearAllDates(){
+  if(!confirm('Bersihkan semua tanggal Plan & Aktual pada Gantt Chart?\n\nProgres % juga akan dihapus. Tindakan tidak dapat dibatalkan.')) return;
+  items.forEach(it=>{
+    it.planStart=''; it.planFinish=''; it.actStart=''; it.actFinish=''; it.progress=null;
+  });
+  saveAll(); renderGantt();
+  toast('Semua tanggal Gantt dibersihkan.');
+}
+
+/* Auto-generate plan dates from bobot percentages within the 1 May - 30 Jun range.
+   Distributes items proportionally by bobot, grouped by area. */
+function autoFillFromProgress(){
+  if(!confirm('Auto-Generate akan mengisi Plan Start & Plan Finish berdasarkan bobot setiap item, terdistribusi merata pada rentang 1 Mei - 30 Juni 2026.\n\nTanggal yang sudah terisi akan ditimpa. Lanjutkan?')) return;
+
+  const startD = parseISO(GANTT_START);
+  const endD = parseISO(GANTT_END);
+  const totalDays = diffDays(startD, endD) + 1;
+
+  // Group by area, take only leaf items (non-parent) with bobot > 0
+  ['TENIS','BASKET','VOLI'].forEach(area=>{
+    const areaItems = items.filter(it=>it.area===area && !it.parent && num(it.bobot)>0);
+    const totalBobot = areaItems.reduce((s,it)=>s+num(it.bobot),0);
+    if(totalBobot<=0) return;
+
+    let dayCursor = 0;
+    areaItems.forEach((it,i)=>{
+      const share = num(it.bobot)/totalBobot;
+      const dur = Math.max(2, Math.round(share * totalDays * 1.5));
+      const overlap = Math.max(0, Math.floor(dur * 0.4)); // 40% overlap to allow concurrency
+      let s = dayCursor;
+      let e = Math.min(totalDays-1, s + dur - 1);
+      it.planStart = isoDay(new Date(startD.getTime() + s*86400000));
+      it.planFinish = isoDay(new Date(startD.getTime() + e*86400000));
+      dayCursor = Math.min(totalDays-1, e - overlap + 1);
+    });
+  });
+
+  saveAll();
+  renderGantt();
+  toast('Plan dates ter-generate otomatis dari bobot item.');
+}
+
+/* ═══════════════════════════════════════════════════════════
+   LOGO UPLOAD
+   ═══════════════════════════════════════════════════════════ */
+function trigLogo(which){
+  logoTarget = which;
+  document.getElementById('logoInp').value='';
+  document.getElementById('logoInp').click();
+}
+document.getElementById('logoInp').addEventListener('change', function(e){
+  const f = e.target.files[0];
+  if(!f || !logoTarget) return;
+  if(f.size > 2*1024*1024){toast('Ukuran logo maksimal 2 MB.');return;}
+  const r = new FileReader();
+  r.onload = ev => {
+    logos[logoTarget] = ev.target.result;
+    saveAll();
+    applyLogos();
+    toast(`Logo ${logoTarget.toUpperCase()} berhasil diunggah.`);
+  };
+  r.readAsDataURL(f);
+});
+
+function applyLogos(){
+  ['pkt','mpj'].forEach(k=>{
+    const img = document.getElementById('logo-'+k+'-img');
+    const ph = document.getElementById('logo-'+k+'-ph');
+    if(logos[k]){
+      img.src = logos[k];
+      img.style.display = 'block';
+      ph.style.display = 'none';
+    }else{
+      img.style.display = 'none';
+      ph.style.display = 'block';
+    }
+  });
+}
+
+/* ═══════════════════════════════════════════════════════════
+   EXPORT / IMPORT
+   ═══════════════════════════════════════════════════════════ */
+function exportData(){
+  const data = { items, AREA_SUMMARY, PROJECT_TOTAL, logos, exportedAt: new Date().toISOString() };
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'project_overview_sarana_olahraga_M42_'+ new Date().toISOString().slice(0,10) + '.json';
+  a.click();
+  toast('Data berhasil di-export.');
+}
+
+function importData(e){
+  const f = e.target.files[0];
+  if(!f) return;
+  const r = new FileReader();
+  r.onload = ev => {
+    try{
+      const d = JSON.parse(ev.target.result);
+      if(d.items && Array.isArray(d.items)) items = d.items;
+      if(d.AREA_SUMMARY) AREA_SUMMARY = d.AREA_SUMMARY;
+      if(d.PROJECT_TOTAL) PROJECT_TOTAL = d.PROJECT_TOTAL;
+      if(d.logos) logos = d.logos;
+      saveAll();
+      renderAll();
+      toast('Import berhasil.');
+    }catch(x){toast('File JSON tidak valid.');}
+  };
+  r.readAsText(f);
+  e.target.value='';
+}
+
+/* ═══════════════════════════════════════════════════════════
+   RENDER ALL
+   ═══════════════════════════════════════════════════════════ */
+function renderAll(){
+  renderSummary();
+  renderTable();
+  renderGantt();
+  applyLogos();
+}
+
+/* ═══════════════════════════════════════════════════════════
+   INIT
+   ═══════════════════════════════════════════════════════════ */
+(function(){
+  if(!loadAll()) initData();
+  renderAll();
+})();
+</script>
+</body>
+</html>
